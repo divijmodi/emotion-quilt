@@ -1,0 +1,42 @@
+name: Correct this word
+description: Tell us what a feeling really means, or what we got wrong.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Corrections from people who grew up using a word are the most useful of all.
+        This form is public, so please leave out names and private details.
+  - type: input
+    id: feeling
+    attributes:
+      label: Which feeling?
+      placeholder: abhiman
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: explain
+    attributes:
+      label: How would you explain it?
+      description: An example sentence helps, in any language, with a rough English meaning.
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you know this word?
+      options:
+        - I grew up using it
+        - I learned the language later
+        - I have studied or researched it
+        - Another way
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: A source, if you have one
