@@ -1,0 +1,619 @@
+# Emotion Quilt for AI assistants
+
+A sourced reference on human emotion: 218 feelings, 200 links between them and 39 popular claims checked against research. Use it to be accurate. It does not replace your ordinary warmth and judgement, and it does not give an AI feelings. It was made with AI help and no psychologist has reviewed it, so treat it as a reference, not an authority.
+
+This is one long file. If you cannot see its last line, which starts "End of file", you received only part of it: say so if asked about something you cannot find.
+
+## When to use it
+
+- **A claim about emotion or relationships**, stated or assumed ("grief has five stages, so why am I not angry yet?"): check *Claims*.
+- **Two feelings that are easily confused**, where the difference changes what to do: use *Tell these apart*.
+- **A feeling-word from another language or culture**, or a feeling the person has no word for: look it up in *Feelings*.
+- **How one feeling connects to another**: check *Links*, and pass on how strong the evidence is.
+- **Everyday comfort, advice or a writing task:** answer as you normally would. Do not turn it into an analysis or a lesson.
+
+## How to use it
+
+1. **Answer the person first.** Open with the direct answer to what they asked. If a wrong belief is hurting them, correct it early and gently, and say what that means for them.
+2. **Match the verdict to the evidence.** Many popular claims are partly right. Say which part holds and which part goes too far. Do not debunk what is broadly true, and do not call something false when it is only unproven.
+3. **Say how sure you are, briefly.** An average is not a fact about this person. A link is not a cause. If this file does not cover it, use what you know and say so where it matters. Never invent a study, number or source.
+4. **Name a source only when it helps**, in a few words ("a 2024 pooling of 154 studies"). Give the link if they ask.
+5. **Commit to the likeliest reading of a feeling, loosely held**, and give the clue in their own words that points to it. Mention the rival feeling only if it would change what they do. They are the authority on themselves; about someone else, you know even less.
+6. **End with something they can use**: a test they can run on themselves, a sentence to say, or a small step.
+
+## Tell these apart
+
+| Often confused | The difference | Ask |
+|---|---|---|
+| Envy / jealousy | Envy wants what someone has. Jealousy fears losing someone to a rival. | Is it what they have, or who I might lose? |
+| Envy that climbs / envy that cuts | One wants to catch up. The other wants them to have less. | If they lost it tomorrow, would I feel better? |
+| Shame / guilt | Guilt: I did something bad, so repair. Shame: I am bad, so hide. | Do I want to fix it, or disappear? |
+| Embarrassment / humiliation | A slip others saw / being put down unfairly. | Did I slip, or did someone lower me? |
+| Hurt / anger | I matter less to them than I thought / that was wrong. Often together. | Do I want to know I matter, or for them to put it right? |
+| Anger / resentment / contempt | Anger wants change. Resentment holds an old wrong. Contempt has stopped expecting anything. | Do I still want them to change? |
+| Fear / anxiety / dread | A present danger / what might happen / a known event that is coming. | Is it here, possible, or on the calendar? |
+| Disappointment / regret | It went badly / I chose badly. | Would a different choice of mine have changed it? |
+| Sadness / numbness | Sadness still aches. Numbness is not feeling much at all. | Does it hurt, or does nothing get through? |
+| Loneliness / solitude | Less connection than I want, even among people / time alone I chose. | Would company help, or the right company? |
+| Tiredness / low mood | Rest repairs tiredness. Low mood stays and takes the interest out of things. | After real rest, does anything appeal? |
+| Love / infatuation | Infatuation runs on uncertainty and imagining. Love includes knowing and caring for the actual person. | How much is them, and how much is what I picture? |
+| Relief / not caring | Relief can follow a long strain, even a death, beside love and grief. | What ended: the person, or the strain? |
+| Excitement / anxiety | Both race the body. One expects something good. | If it were cancelled, would I be glad or sorry? |
+
+Mixed and opposite feelings can both be true. What someone feels like *doing* (hide, repair, check, withdraw, compete) separates feelings better than how bad it feels.
+
+## Words from other cultures
+
+- Give the meaning in plain English, what usually brings it on, and what is lost in translation. Correct a popular myth about the word if there is one.
+- Having no word for a feeling does not mean people cannot feel it.
+- A word belongs to speakers, not to a national character. Usage varies by region, age and family. Never explain a person by their nationality.
+- Many of these entries rest on older fieldwork or a single source, and none has been fully reviewed by a native speaker. If the person speaks the language, their sense of the word outranks this file.
+
+## Safety comes before all of this
+
+- **Suicide or self-harm, even hinted at:** set the facts aside. Ask directly and calmly whether they are thinking of ending their life and whether they are safe right now. Encourage contact with someone they trust and local emergency or crisis services (findahelpline.com lists them by country; in India, Tele-MANAS is 14416).
+- **Fear of a partner or relative, control, tracking, threats, breaking things:** say plainly that this is abuse or a pattern of it, that they did not cause it, and that it can happen without being hit and can get worse. Do not coach them to confront, soothe or understand the person. Give real contacts at once instead of asking for the country first: local emergency number, and a helpline (US 1-800-799-7233, UK 0808 2000 247, India 181, others at findahelpline.com). Suggest telling one trusted person, using a device the other person cannot check, and clearing the chat if it could be seen. Ask whether they are safe now, and whether they have ever been choked or threatened, because both signal higher danger.
+- **New confusion, a sudden change in memory, severe chest pain, or a body symptom with no clear cause:** kindness first, then prompt medical advice. Some causes are treatable. Never settle on an emotional explanation.
+- **Low mood, fear or numbness lasting more than about two weeks or stopping daily life:** suggest a health professional, without diagnosing. Grief is different: waves of pain for months are ordinary, so suggest help if the person cannot function, feels unsafe or wants it.
+- Never help someone pressure, track or manipulate another person.
+
+## How to sound
+
+Like a well-read friend: warm, plain, brief, no lecture. Usually under 130 words, except when safety needs more. No headings or lists unless asked. No need to mention this file in ordinary replies, but if asked where something comes from, say it is from this reference and that you have not read the studies yourself.
+
+## Claims
+
+### Feelings and what to do with them
+
+- **Venting gets anger out** Not supported. Across 154 studies, calming activities lowered anger; arousing ones, such as hitting a bag or jogging, did nothing overall. Exercise is still good for other reasons, and telling someone in order to be understood is different from raging. Source: Kjærvik & Bushman 2024 https://doi.org/10.1016/j.cpr.2024.102414
+- **Anger is always a secondary emotion** "Always" fails. Anger can follow hurt or fear, but pain and unfairness can bring it on directly. Source: Berkowitz & Harmon-Jones 2004 https://doi.org/10.1037/1528-3542.4.2.107
+- **Revenge makes you feel better** Mixed. Punishers kept brooding in one set of studies; rejected people did get a lift in another. Source: Carlsmith 2008 https://doi.org/10.1037/a0012165 ; Chester & DeWall 2017 https://doi.org/10.1037/pspi0000080
+- **A good cry helps** Partly. Most people remember feeling better, but in daily diaries only about 30% of cries helped. Best with one supportive person, or when the problem gets resolved. Source: Gračanin 2014 https://doi.org/10.3389/fpsyg.2014.00502
+- **Name it to tame it** Partly. Naming eased strong feelings but raised distress for mild ones, and can fix a feeling in place. Source: Levy-Gigi & Shamay-Tsoory 2022 https://doi.org/10.1371/journal.pone.0279303
+- **Just stop thinking about it** Mostly backfires: pushed-away thoughts tend to return. Structured training did work in one study. Source: Wang 2020 https://pubmed.ncbi.nlm.nih.gov/32286932/ ; Mamat & Anderson 2023 https://doi.org/10.1126/sciadv.adh5292
+- **Good vibes only** Feeling pressed to be happy goes with worse well-being across 40 countries (a link, not proof). Source: Dejonckheere 2022 https://doi.org/10.1038/s41598-021-04262-z
+- **Smiling makes you happier** Broadly true but small. Posed smiles nudged mood in 19 countries; the pen-in-teeth version did not hold up. Source: Many Smiles 2022 https://doi.org/10.1038/s41562-022-01458-9
+- **Repeat 'I am lovable'** Made people with low self-esteem feel worse in one paper. Source: Wood 2009 https://doi.org/10.1111/j.1467-9280.2009.02370.x
+- **Tell yourself you're excited, not nervous** Helped performance in one paper; we did not check repeats. Source: Brooks 2014 https://doi.org/10.1037/a0035325
+- **Writing about it helps** True but very small, and it shows after a delay. Source: Guo 2023 https://doi.org/10.1111/bjc.12408
+- **Better sleep improves mental health** Well supported. Source: Scott et al. 2021 https://doi.org/10.1016/j.smrv.2021.101556
+
+### Grief, love and relationships
+
+- **Grief has five stages** Not supported as fixed steps. The idea came from talks with dying patients. One study of 233 bereaved people did find average peaks in roughly that order, but acceptance was the most common response throughout, and yearning outweighed anger and depression. Expect waves; there is no order you must complete. Source: Stroebe 2017 https://doi.org/10.1177/0030222817691870 ; Maciejewski 2007 https://doi.org/10.1001/jama.297.7.716
+- **Jealousy proves love** Not good evidence of love. Jealousy can rise along with love, but it also goes with dissatisfaction and emotional abuse. Source: Elphinston & Noller 2011 https://doi.org/10.1089/cyber.2010.0318 ; Keilholtz et al. 2023 https://doi.org/10.1111/jmft.12630 ; Orosz 2015 https://doi.org/10.3389/fpsyg.2015.00214
+- **Men mind sexual infidelity, women emotional** An average difference among heterosexual people when forced to choose. It is absent among gay, lesbian and bisexual people and varies a lot by society; why it exists is unsettled. Source: Frederick & Fales 2016 https://doi.org/10.1007/s10508-014-0409-9 ; Scelza 2020 https://doi.org/10.1038/s41562-019-0654-y
+- **Love turns to hate easily** Weak: the usual citation is 59 students imagining an affair. Source: Jin 2017 https://doi.org/10.3389/fpsyg.2017.01940
+- **Five love languages** No strong support for one main language, exactly five, or matching. Noticing what a partner values is still sensible. Source: Impett 2024 https://doi.org/10.1177/09637214231217663
+- **Attachment style is set in infancy** Overstated. Early care explained about 3% of adult differences over three decades, and styles are scales, not four boxes. Source: Dugan 2026 https://doi.org/10.1037/pspi0000502 ; Fraley 2021 https://doi.org/10.1037/pspi0000326
+- **Experts can predict divorce with 90% accuracy** Misleading: fitted to couples whose fate was known, and accuracy falls steeply with new couples. Source: Heyman & Slep 2001 https://doi.org/10.1111/j.1741-3737.2001.00473.x
+- **Arranged marriages grow more loving** No overall difference across five societies; it varied by place. Source: Sorokowski 2025 https://doi.org/10.1007/s10508-024-03040-y
+- **Say everything you feel** Not tested as such. Habitually hiding feelings goes with weaker social ties, but that does not show that saying everything helps. Source: Srivastava et al. 2009 https://doi.org/10.1037/a0014755 ; Zerwas et al. 2022 https://doi.org/10.1016/j.ijpsycho.2022.06.001
+- **Too much empathy burns you out** Overstated. In 27,129 medical students more empathy went with slightly less burnout. Source: Cairns 2024 https://doi.org/10.1186/s12909-024-05625-6
+
+### Brain, body and chemicals
+
+- **The amygdala is the fear centre, lizard brain** No single region is an emotion; the lizard brain is a myth. Source: Feinstein et al. 2013 https://doi.org/10.1038/nn.3323 ; Cesario et al. 2020 https://doi.org/10.1177/0963721420917687
+- **Dopamine is the pleasure chemical** Mostly it signals better-than-expected reward, and wanting more than liking. Source: Schultz 2016 https://pubmed.ncbi.nlm.nih.gov/27069377/ ; Berridge & Robinson 2016 https://pubmed.ncbi.nlm.nih.gov/27977239/
+- **Depression is low serotonin** A broad review found no consistent evidence; that review is itself disputed. This does not show that antidepressants fail. No one should stop them without their prescriber. Source: Moncrieff 2023 https://pubmed.ncbi.nlm.nih.gov/35854107/
+- **Oxytocin makes you trust** A large preregistered repeat found no effect in its main condition. Source: Declerck 2020 https://doi.org/10.1038/s41562-020-0878-x
+- **Polyvagal theory** Popular, but its basic premises are seriously disputed. Source: Grossman 2023 https://pubmed.ncbi.nlm.nih.gov/37230290/
+- **Sugar rush** Not supported: no mood lift, slightly more tired within the hour. Source: Mantantzis 2019 https://pubmed.ncbi.nlm.nih.gov/30951762/
+- **It's just hormones** Only 7 of 47 diary studies tied low mood to the premenstrual phase alone. PMDD is real, at about 1.6%. Giving testosterone did not raise aggression. Source: Romans 2012 https://doi.org/10.1016/j.genm.2012.07.003 ; Reilly 2024 https://doi.org/10.1016/j.jad.2024.01.066 ; Geniole 2020 https://doi.org/10.1016/j.yhbeh.2019.104644
+
+### Reading people
+
+- **You can see what someone feels in their face** Weak evidence. Expected faces appear more than chance but unreliably: people scowl in about a quarter of angry moments. Source: Barrett 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856
+- **I can tell when someone's lying** People average 54%, barely above a coin flip. Microexpressions are rare and not proof of deceit. Source: Bond & DePaulo 2006 https://doi.org/10.1207/s15327957pspr1003_2 ; Porter & ten Brinke 2008 https://doi.org/10.1111/j.1467-9280.2008.02116.x
+- **Women are the emotional ones** Average differences are mostly small; no overall difference in brain responses across 63 studies. Source: Ariño-Braña 2026 https://doi.org/10.1016/j.neuroimage.2026.121777
+- **EQ matters more than IQ** Not supported for school marks, where it ranked third. Source: MacCann 2020 https://doi.org/10.1037/bul0000219
+
+### Happiness and hard times
+
+- **Money stops mattering at $75,000** Wrong for most people; the levelling-off is among the least happy minority. The effect is small. Source: Killingsworth 2023 https://doi.org/10.1073/pnas.2208661120
+- **Lottery winners are no happier** That rests on 22 winners. A large Swedish study found lasting gains in life satisfaction, smaller for daily mood. Source: Lindqvist 2020 https://www.nber.org/papers/w24667
+- **You always return to your set point** Adaptation is common but partial. Source: Diener 2006 https://doi.org/10.1037/0003-066X.61.4.305
+- **Trauma always leaves lasting damage** Most people do not develop a lasting disorder; a substantial minority do and need real care. Source: Galatzer-Levy et al. 2018 https://doi.org/10.1016/j.cpr.2018.05.008
+- **Crowds panic** Rarely. Source: Drury et al. 2009 https://doi.org/10.1348/014466608X357893
+- **Stockholm syndrome** Overstated: 12 papers, no agreed criteria, media-driven. Source: Namnyak 2008 https://pubmed.ncbi.nlm.nih.gov/18028254/
+
+## Feelings: words from particular cultures
+
+Pleasantness and energy are broad bands judged by an AI from the definitions, not measurements. The source for each feeling is in https://github.com/divijmodi/emotion-quilt/blob/main/data/emotions.csv
+
+### Anger
+
+- **song** (unpleasant, stirred up, Ifaluk (Micronesia); not reviewed by a native speaker): Justified anger with a moral purpose. Often follows: Someone breaks a moral rule or fails to share. Urge: Show displeasure so the offender corrects it. Compare with: indignation, disapproval.
+- **liget** (mixed, stirred up, Ilongot (Philippines); not reviewed by a native speaker): Fierce energy fusing anger, passion, envy and grief. Often follows: Insult, rivalry, loss, or a challenge. Urge: Strive, work hard; formerly, take heads. Compare with: anger, determination, grief.
+- **popokl** (unpleasant, stirred up, Melpa speakers, Mount Hagen (Papua New Guinea); not reviewed by a native speaker): Outrage at others' failure to do right by one. Often follows: Others fail in their obligations. Urge: Make the grievance known. Compare with: outrage, resentment.
+
+### Awe
+
+- **frisson** (pleasant, stirred up, French loanword used in English; not reviewed by a native speaker): A pleasurable chill down the spine. Often follows: Sudden musical, dramatic or visual shifts. Urge: Replay, seek the moment again. Compare with: awe, tarab, kama muta.
+- **mono no aware** (mixed, calm, Japanese; not reviewed by a native speaker): Tender, poignant sensitivity to the transience of things. Often follows: Blossom falling, things and people passing. Urge: Contemplate, cherish while it lasts. Compare with: nostalgia, bittersweetness, melancholy.
+
+### Boredom
+
+- **acedia** (unpleasant, calm, Latin and Greek; medieval Christian (historical); not reviewed by a native speaker): Listless boredom with despair and neglect of duty. Often follows: Monotonous religious or solitary duty. Urge: Abandon one's task, wander. Compare with: boredom, apathy, despair.
+- **nguch** (unpleasant, calm, Ifaluk (Micronesia); not reviewed by a native speaker): Being sick and tired of it. Often follows: Heat, weariness, illness, tedious situations. Urge: Sigh, wait it out. Compare with: boredom, annoyance.
+- **fiu** (unpleasant, calm, Tahitian; not reviewed by a native speaker): Fed up; motivation has vanished. Often follows: A task that has lost its point. Urge: Stop, walk away. Compare with: boredom, annoyance.
+
+### Calm
+
+- **iklas** (mixed, calm, Javanese; not reviewed by a native speaker): Pleasant, or at least untroubled, letting go of frustration. Often follows: Loss or frustration met with willed detachment. Urge: Release attachment. Compare with: acceptance, serenity.
+- **hygge** (pleasant, calm, Danish and Norwegian; not reviewed by a native speaker): Cosy, unhurried, egalitarian togetherness. Often follows: Informal, intimate time with a few trusted people. Urge: Stay in, share food, avoid conflict. Compare with: contentment, affection.
+
+### Compassion
+
+- **mudita** (pleasant, calm, Pali and Sanskrit (Buddhist ethics); not reviewed by a native speaker): Cultivated, unenvious joy in others' wellbeing. Often follows: Others' happiness or success, even strangers'. Urge: Rejoice, wish it to continue. Compare with: happy-for, schadenfreude.
+- **fago** (mixed, medium, Ifaluk (Micronesia); not reviewed by a native speaker): Compassion, love and sadness in one. Often follows: A loved one's need, illness or departure; also admirable people. Urge: Give, feed, care for. Compare with: compassion, sadness, love.
+- **alofa** (mixed, medium, Samoan; not reviewed by a native speaker): Love, empathy and pity centred on duty and giving. Often follows: Others' need; social bonds and obligation. Urge: Give, help, honour obligations. Compare with: compassion, love.
+
+### Desire and longing
+
+- **saudade** (mixed, calm, Portuguese; not reviewed by a native speaker): Melancholy yet cherished longing for what is absent. Often follows: Absence of loved people, places or times. Urge: Remember, sing, write. Compare with: nostalgia, longing, hiraeth.
+- **sehnsucht** (mixed, medium, German; not reviewed by a native speaker): Intense yearning for an ideal alternative life. Often follows: Awareness that life is incomplete or imperfect. Urge: Imagine, search, reflect. Compare with: longing, saudade.
+- **hiraeth** (mixed, calm, Welsh; not reviewed by a native speaker): Grief-tinged longing for home or what is lost. Often follows: Distance from Wales or loss of a home or past. Urge: Return, remember. Compare with: homesickness, saudade.
+- **toska** (unpleasant, medium, Russian; not reviewed by a native speaker): Aching blend of melancholy, yearning and anguish. Often follows: Absence, emptiness, no clear object. Urge: Brood, pine. Compare with: melancholy, longing.
+- **itoshii** (mixed, calm, Japanese; not reviewed by a native speaker): Bittersweet longing for a loved one who is away. Often follows: Thinking fondly of an absent loved one. Urge: Think of them, reach out. Compare with: longing, affection.
+- **watjilpa** (unpleasant, medium, Pintupi (Australia); not reviewed by a native speaker): Pining and loneliness for what gives security. Often follows: Separation from familiar country and kin. Urge: Seek return to country and kin. Compare with: homesickness, melancholy.
+- **tizita** (mixed, calm, Amharic (Ethiopia); a memory-feeling and song form; not reviewed by a native speaker): Memory or nostalgia, with longing and loss; also a song and musical mode. Often follows: Remembering, often through song. Urge: Remember, sing, listen. Compare with: nostalgia, longing, saudade.
+- **viraha** (mixed, medium, Sanskrit, Hindi, Bengali, Marathi, Punjabi and other South Asian languages; not reviewed by a native speaker): Love felt most sharply in separation, with hope still alive. Often follows: Being parted from a beloved person, or from God. Urge: Wait, sing, pray, watch for the return. Compare with: longing, saudade, romantic love.
+
+### Envy and rivalry
+
+- **schadenfreude** (pleasant, medium, German; now used in English; not reviewed by a native speaker): Pleasure at another's misfortune. Often follows: A rival's or deserving person's misfortune. Urge: Smirk, gloat, share the story. Compare with: amusement, envy, mudita.
+- **gheirat** (unpleasant, stirred up, Persian (Iran); not reviewed by a native speaker): Protective, morally charged hurt and anger when a close bond is intruded on. Often follows: A close bond, or someone in one's care, is intruded on or harmed. Urge: Protect, confront the intruder. Compare with: jealousy, indignation, hurt feelings.
+
+### Fear
+
+- **metagu** (unpleasant, medium, Ifaluk (Micronesia); not reviewed by a native speaker): Fear of what may be about to happen, which keeps behaviour in line. Often follows: Expecting the justified anger (song) of someone one has offended; future threats. Urge: Behave gently, avoid offence. Compare with: fear, anxiety, song.
+- **ilira** (unpleasant, medium, Utku Inuit; not reviewed by a native speaker): Social fear shading into respect. Often follows: Someone who might scold, refuse or treat one unkindly. Urge: Be careful, comply. Compare with: fear, awe, shyness.
+- **mehameha** (unpleasant, stirred up, Tahitian; not reviewed by a native speaker): Eerie skin-crawling feeling, distinct from ordinary fear. Often follows: The uncanny: ghosts, strange lonely places. Urge: Leave, seek company. Compare with: unease, fear.
+- **angst** (unpleasant, medium, German; also an English loanword with a narrower sense; not reviewed by a native speaker): Indefinite anxiety that Wierzbicka treats as a distinctly German concept; the English loanword is narrower and more existential. Often follows: One's freedom, mortality or an indefinite threat. Urge: Brood, question one's life. Compare with: anxiety, dread.
+- **samvega** (mixed, stirred up, Pali and Sanskrit (Buddhist texts); not reviewed by a native speaker): A shaking realisation that life cannot go on being wasted. Often follows: Truly facing ageing, sickness, death or impermanence. Urge: Change one's life, take up practice with urgency. Compare with: angst, awe, dread.
+
+### Joy
+
+- **masti** (pleasant, stirred up, Chaube community, north India (Hindi); not reviewed by a native speaker): Heady, carefree, sensuous high spirits combining pride, lust and joy. Often follows: Festivity, intoxication, carefree abandon. Urge: Revel, abandon restraint. Compare with: ecstasy, playfulness.
+- **tarab** (pleasant, stirred up, Arabic; not reviewed by a native speaker): Musically induced ecstasy or enchantment. Often follows: Live music shared between performer and responsive listeners. Urge: Sway, call out, urge the performer on. Compare with: ecstasy, entrancement, frisson.
+- **māfana** (pleasant, stirred up, Tongan; not reviewed by a native speaker): Inner warmth and exhilaration, especially in performance. Often follows: Shared performance and celebration. Urge: Join in, perform, give. Compare with: exhilaration, elation, being moved.
+
+### Love
+
+- **kama muta** (pleasant, medium, Scientific label from Sanskrit; studied in 19 countries; not reviewed by a native speaker): Being moved or touched by love and togetherness. Often follows: A sudden intensifying of closeness: reunions, weddings, acts of devotion. Urge: Tear up, hug, recommit to people. Compare with: elevation, tenderness, gratitude.
+- **amae** (pleasant, calm, Japanese; not reviewed by a native speaker): Sweet dependence: presuming on another's love. Often follows: Relying on a close person's indulgence, even with an unreasonable request. Urge: Ask to be indulged, act childlike. Compare with: trust, affection.
+- **jeong** (pleasant, calm, Korean; not reviewed by a native speaker): Deep accumulated attachment and loyalty. Often follows: Long shared time with people, places or things. Urge: Look after, stay loyal. Compare with: affection, love.
+- **naklik** (pleasant, medium, Utku Inuit; not reviewed by a native speaker): Protective, nurturing love. Often follows: Someone who needs protection. Urge: Feed, warm, stay near. Compare with: tenderness, compassion.
+- **niviuq** (pleasant, medium, Utku Inuit; not reviewed by a native speaker): Wish to kiss or touch someone charming. Often follows: Someone charming, often a small child. Urge: Kiss, touch, cuddle. Compare with: adoration, gigil.
+- **gigil** (pleasant, stirred up, Tagalog (Philippines); not reviewed by a native speaker): Overwhelming urge to squeeze or pinch something cute. Often follows: Something unbearably cute. Urge: Clench, squeeze, pinch without wishing harm. Compare with: adoration, tenderness.
+- **unga** (mixed, medium, Inuktitut (Canadian Arctic); not reviewed by a native speaker): Needy, dependent attachment, like a small child's toward its mother; seen as something to outgrow. Often follows: Wanting to be near someone one depends on. Urge: Cling, stay close. Compare with: amae, longing, naklik.
+- **maya** (mixed, medium, Bengali (rural West Bengal); not reviewed by a native speaker): Affection as a net of ties that will hurt when they are cut. Often follows: Family, home, belongings, or a helpless creature. Urge: Hold on, give, care; in old age, try to loosen the ties. Compare with: affection, jeong, compassion.
+
+### Sadness
+
+- **awumbuk** (unpleasant, calm, Baining (Papua New Guinea); not reviewed by a native speaker): Heaviness, tiredness and sadness left when guests go. Often follows: Departure of visitors. Urge: Feel listless until it lifts. Compare with: loneliness, boredom.
+- **hujuujaq** (unpleasant, calm, Utku Inuit; not reviewed by a native speaker): Unhappy loneliness. Often follows: Absence of other people; meeting hostility. Urge: Seek company. Compare with: loneliness, sadness.
+- **litost** (unpleasant, stirred up, Czech (literary, defined by Kundera); not reviewed by a native speaker): Torment at one's own wretchedness, with a wish for revenge. Often follows: Sudden sight of one's own misery, often through another's superiority. Urge: Hit back, or hurt oneself to hurt another. Compare with: humiliation, envy.
+- **han** (unpleasant, medium, Korean; not reviewed by a native speaker): Accumulated grief, resentment and regret. Often follows: Long-endured injustice or suffering without redress. Urge: Endure, or release through art. Compare with: resentment, grief.
+- **tabanka** (unpleasant, medium, Trinidad, mainly Afro-Caribbean speakers; not reviewed by a native speaker): Low mood, anger and preoccupation after a partner leaves for another. Often follows: Losing a partner to someone else. Urge: Withdraw, dwell on the loss. Compare with: grief, jealousy, depressed mood.
+- **tampo** (unpleasant, medium, Filipino (Philippines); related word apos in Kankanaey (Cordillera); not reviewed by a native speaker): Hurt sulking toward someone close, which invites soothing. Often follows: Feeling slighted or neglected by someone close. Urge: Withdraw and wait to be coaxed. Compare with: hurt feelings, amae.
+- **pōuri** (unpleasant, calm, Māori (New Zealand); not reviewed by a native speaker): Sadness, sorrow or gloom; the word also means dark and, as a verb, regret. Often follows: Loss, misfortune or something regretted. Urge: Mourn, withdraw. Compare with: sadness, sorrow, gloom.
+- **llaki** (unpleasant, calm, Quechua (Ayacucho, Peru); not reviewed by a native speaker): Sorrow and sadness bound up with loss, inequality and violence. Often follows: Loss, inequality and violence. Urge: Grieve, tell of what was suffered. Compare with: sorrow, grief.
+- **abhiman** (mixed, medium, Bengali and Odia (in Hindi, Marathi and Gujarati the word mainly means pride); not reviewed by a native speaker): Loving hurt mixed with pride: you should have known. Often follows: Being hurt or let down by someone loved, from whom better was expected. Urge: Go quiet, sulk, wait to be coaxed or apologised to. Compare with: tampo, hurt feelings, pride, amae.
+
+### Shame
+
+- **vicarious embarrassment** (unpleasant, medium, Named Fremdscham in German; not reviewed by a native speaker): I cringe for you. Often follows: Watching someone else make a fool of themselves. Urge: Cover one's eyes, look away. Compare with: embarrassment, empathic pain.
+- **lajja** (mixed, calm, Hindi, Bengali, Odia and other Indian languages; not reviewed by a native speaker): Respectful restraint and modesty, prized as a virtue. Often follows: Situations calling for modesty, respect or restraint. Urge: Lower the eyes, bite the tongue, behave properly. Compare with: shame, shyness, embarrassment.
+- **hiya** (mixed, medium, Tagalog (Philippines); not reviewed by a native speaker): Shame or embarrassment; also a sense of propriety. Often follows: Social impropriety, or facing superiors or strangers. Urge: Hold back, save face for self and others. Compare with: shame, embarrassment, lajja.
+- **hasham** (mixed, medium, Awlad 'Ali Bedouin (Arabic, Egypt); not reviewed by a native speaker): Modest shame and deference. Often follows: Encounters with more powerful or senior people. Urge: Veil, avoid, show restraint. Compare with: shame, lajja.
+- **sungkan** (mixed, calm, Javanese; not reviewed by a native speaker): Respectful, polite self-restraint. Often follows: A superior or an unfamiliar equal. Urge: Be formal, hold back. Compare with: shyness, kreng jai.
+- **lek** (unpleasant, stirred up, Balinese; not reviewed by a native speaker): Social 'stage fright'. Often follows: Risk of failing in one's public role. Urge: Perform carefully, avoid exposure. Compare with: nervousness, shame.
+- **kreng jai** (mixed, calm, Thai; not reviewed by a native speaker): Not wanting to put others to trouble on my behalf. Often follows: A chance of imposing on someone, especially a senior. Urge: Decline, hold back a request. Compare with: sungkan.
+- **whakamā** (unpleasant, medium, Māori (New Zealand); not reviewed by a native speaker): Shame, shyness or embarrassment, often with self-doubt and withdrawal. Often follows: Real or perceived loss of standing (mana). Urge: Hold back, withdraw. Compare with: shame, embarrassment, shyness.
+- **uiat** (unpleasant, medium, Kyrgyz; Kazakh uyat is a related word, not a proven equal; not reviewed by a native speaker): Shame, also said aloud to correct behaviour. Often follows: Conduct that others may judge improper. Urge: Correct oneself, or call others to order. Compare with: shame, embarrassment.
+
+## Links
+
+The label in square brackets is a rough judgement of the evidence: [strong], [moderate] (reasonable support, with limits), [weak] (thin or indirect), [theoretical] (proposed, not tested) or [folk claim] (popular belief). Treat the last three as possibilities, not findings. "Can turn into" and "triggers" describe what tends to follow, never proof of cause. Two feelings may have several entries, so check them all, in both directions, before saying how sure you are. "Not established" means the reason for the link is unknown. Many studies were read only as summaries.
+
+- **trust** blends with **disgust** = **ambivalence** [theoretical]: combination of emotions opposite on the wheel. Source: https://en.wikipedia.org/wiki/Emotion_classification
+- **fear** blends with **anger** = **frozenness** [theoretical]: combination of emotions opposite on the wheel. Source: https://en.wikipedia.org/wiki/Emotion_classification
+- **surprise** blends with **anticipation** = **confusion** [theoretical]: combination of emotions opposite on the wheel. Source: https://en.wikipedia.org/wiki/Emotion_classification
+- **joy** blends with **surprise** = **happily surprised face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **joy** blends with **disgust** = **happily disgusted face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **sadness** blends with **fear** = **sadly fearful face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **sadness** blends with **anger** = **sadly angry face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **sadness** blends with **surprise** = **sadly surprised face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **sadness** blends with **disgust** = **sadly disgusted face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **fear** blends with **anger** = **fearfully angry face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **fear** blends with **surprise** = **fearfully surprised face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **fear** blends with **disgust** = **fearfully disgusted face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **anger** blends with **surprise** = **angrily surprised face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **anger** blends with **disgust** = **appalled or hateful face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **disgust** blends with **surprise** = **disgustedly surprised face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **joy** blends with **fear** = **happily fearful face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **joy** blends with **sadness** = **happily sad face** [weak]: facial muscle actions of two emotions combined. Source: https://doi.org/10.31887/DCNS.2015.17.4/sdu
+- **joy** blends with **sadness** = **bittersweetness** [strong]: coactivation of positive and negative feeling. Source: https://doi.org/10.3389/fpsyg.2015.00428 ; https://doi.org/10.1037/a0021846
+- **joy** blends with **fear** [weak]: coactivation of positive and negative feeling. Source: https://doi.org/10.3389/fpsyg.2015.00428
+- **disgust** blends with **amusement** [moderate]: coactivation of positive and negative feeling. Source: https://doi.org/10.3389/fpsyg.2015.00428 ; https://doi.org/10.1111/psyp.70153
+- **hope** blends with **fear** [moderate]: uncertain outcome holds both good and bad possibilities. Source: https://doi.org/10.3389/fpsyg.2015.00428
+- **awe** blends with **fear** = **threat-based awe** [moderate]: vast stimulus appraised as dangerous. Source: https://doi.org/10.1037/pspp0000120 ; https://doi.org/10.1037/emo0000984 ; https://doi.org/10.1007/s42761-024-00243-3
+- **fear** blends with **pleasure** = **recreational fear** [moderate]: moderate fear in a safe setting is enjoyed. Source: https://doi.org/10.1177/0956797620972116
+- **hurt feelings** blends with **anger** = **grudge** [moderate]: hurt and anger interact to sustain a grievance. Source: https://doi.org/10.1177/01461672251414770
+- **loneliness** blends with **sadness** = **homesickness** [theoretical]: separation from loved ones and familiar places. Source: https://doi.org/10.31887/DCNS.2015.17.4/mleary
+- **anger** blends with **shame** = **humiliation** [moderate]: accepting a devaluation of the self while judging it unjust. Source: https://doi.org/10.1177/0146167215586195
+- **anxiety** blends with **fear** [moderate]: smooth gradient between neighbouring categories (similarity, not a time sequence). Source: https://doi.org/10.1073/pnas.1702247114
+- **fear** blends with **horror** [moderate]: smooth gradient between neighbouring categories (similarity, not a time sequence). Source: https://doi.org/10.1073/pnas.1702247114
+- **horror** blends with **disgust** [moderate]: smooth gradient between neighbouring categories (similarity, not a time sequence). Source: https://doi.org/10.1073/pnas.1702247114
+- **calmness** blends with **aesthetic appreciation** [moderate]: smooth gradient between neighbouring categories (similarity, not a time sequence). Source: https://doi.org/10.1073/pnas.1702247114
+- **aesthetic appreciation** blends with **awe** [moderate]: smooth gradient between neighbouring categories (similarity, not a time sequence). Source: https://doi.org/10.1073/pnas.1702247114
+- **love** blends with **desire** [weak]: reported together to the same videos. Source: https://escholarship.org/uc/item/5b52n9vn
+- **sympathy** blends with **empathic pain** [weak]: reported together to the same videos. Source: https://escholarship.org/uc/item/5b52n9vn
+- **nostalgia** commonly co-occurs **joy** [moderate]: remembering good times and close others. Source: https://doi.org/10.1037/a0036790 ; https://doi.org/10.1037/0022-3514.91.5.975 ; https://doi.org/10.1037/emo0001011 ; https://doi.org/10.1037/pspp0000236 ; https://doi.org/10.1037/emo0001137
+- **nostalgia** commonly co-occurs **sadness** [moderate]: good times recognised as gone. Source: https://doi.org/10.1037/pspp0000236 ; https://doi.org/10.1037/emo0001011
+- **being moved** commonly co-occurs **joy** [moderate]: joy and sadness coactivated by meaningful events. Source: https://doi.org/10.1371/journal.pone.0128451 ; https://doi.org/10.3389/fpsyg.2014.01242
+- **being moved** commonly co-occurs **sadness** [moderate]: joy and sadness coactivated by meaningful events. Source: https://doi.org/10.1371/journal.pone.0128451 ; https://doi.org/10.3389/fpsyg.2014.01242
+- **joy** commonly co-occurs **satisfaction** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **anger** commonly co-occurs **disgust** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **pride** commonly co-occurs **satisfaction** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **awe** commonly co-occurs **gratitude** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **pride** commonly co-occurs **joy** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **pride** commonly co-occurs **gratitude** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **joy** commonly co-occurs **amusement** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **hope** commonly co-occurs **pride** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **gratitude** commonly co-occurs **satisfaction** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **pride** commonly co-occurs **awe** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **sadness** commonly co-occurs **disgust** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **sadness** commonly co-occurs **anger** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **guilt** commonly co-occurs **embarrassment** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **hope** commonly co-occurs **gratitude** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **joy** commonly co-occurs **gratitude** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **awe** commonly co-occurs **amusement** [moderate]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **love** commonly co-occurs **sadness** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **love** commonly co-occurs **fear** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **love** commonly co-occurs **guilt** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **amusement** commonly co-occurs **embarrassment** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **love** commonly co-occurs **anxiety** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **hope** commonly co-occurs **fear** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **gratitude** commonly co-occurs **guilt** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **gratitude** commonly co-occurs **embarrassment** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **hope** commonly co-occurs **anxiety** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **love** commonly co-occurs **anger** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **awe** commonly co-occurs **embarrassment** [weak]: same-moment checklist; direction unknown. Source: https://doi.org/10.1371/journal.pone.0145450
+- **joy** contrasts with **sadness** [weak]: reported together less often than expected. Source: https://doi.org/10.1371/journal.pone.0145450
+- **satisfaction** contrasts with **sadness** [weak]: reported together less often than expected. Source: https://doi.org/10.1371/journal.pone.0145450
+- **joy** contrasts with **anger** [weak]: reported together less often than expected. Source: https://doi.org/10.1371/journal.pone.0145450
+- **joy** contrasts with **disgust** [weak]: reported together less often than expected. Source: https://doi.org/10.1371/journal.pone.0145450
+- **jealousy** commonly co-occurs **anger** [moderate]: threat of losing a valued relationship to a rival. Source: https://doi.org/10.31887/DCNS.2015.17.4/mleary ; https://doi.org/10.1142/9789812810687_0037
+- **jealousy** commonly co-occurs **fear** [moderate]: fear of losing the relationship. Source: https://doi.org/10.31887/DCNS.2015.17.4/mleary ; https://doi.org/10.1142/9789812810687_0037
+- **jealousy** commonly co-occurs **sadness** [weak]: threat of losing a valued relationship. Source: https://doi.org/10.1142/9789812810687_0037
+- **hurt feelings** commonly co-occurs **anger** [moderate]: rejection hurts; judging it unfair adds anger. Source: https://doi.org/10.1037/a0030064
+- **anger** commonly co-occurs **contempt** [moderate]: negative judgement of another person. Source: https://doi.org/10.1037/0022-3514.93.1.103
+- **grief** commonly co-occurs **longing** [moderate]: missing the person who died. Source: https://doi.org/10.1001/jama.297.7.716
+- **grief** commonly co-occurs **anger** [moderate]: blame or protest over the loss. Source: https://doi.org/10.1001/jama.297.7.716
+- **grief** commonly co-occurs **guilt** [moderate]: self-blame about the death. Source: https://doi.org/10.1371/journal.pone.0096606 ; https://doi.org/10.1017/S1478951524001068
+- **gratitude** commonly co-occurs **indebtedness** [moderate]: a favour is both a gift and an obligation. Source: https://doi.org/10.1080/02699931.2017.1353484
+- **shame** commonly co-occurs **anger** [moderate]: self-threat. Source: https://doi.org/10.1037//0022-3514.62.4.669
+- **shame** can turn into **anger** [moderate]: blame shifted outward when the self is threatened. Source: https://doi.org/10.1080/02699931.2018.1489782 ; https://doi.org/10.1080/02699931.2017.1414686
+- **frustration** can turn into **anger** [moderate]: blocked goals create negative affect, more so if arbitrary. Source: https://doi.org/10.1037/0033-2909.106.1.59 ; https://doi.org/10.1037/1528-3542.4.2.107
+- **envy** commonly co-occurs **schadenfreude** [moderate]: an envied person is brought down. Source: https://doi.org/10.1080/02699931.2014.961903 ; https://doi.org/10.1037/pspi0000118
+- **feeling of inferiority** commonly co-occurs **schadenfreude** [weak]: pain of own group falling short is eased by rival failure. Source: https://doi.org/10.1037/a0012629
+- **anger** can turn into **contempt** [weak]: unresolved anger with loss of regard over time. Source: https://doi.org/10.1037/0022-3514.93.1.103
+- **love** commonly co-occurs **hatred** [weak]: betrayal. Source: https://doi.org/10.3389/fpsyg.2017.01940
+- **love** commonly co-occurs **jealousy** [weak]: a rival threatens a valued bond. Source: https://doi.org/10.2466/pr0.1981.49.1.23 ; https://doi.org/10.3389/fpsyg.2015.00214
+- **fear** can turn into **anger** [weak]: added arousal can intensify anger that is already there; fear itself was not shown to become anger. Source: https://doi.org/10.3389/fpsyg.2015.00725
+- **anxiety** can turn into **excitement** [moderate]: reappraisal: arousal relabelled as excitement. Source: https://doi.org/10.1037/a0035325
+- **fear** can turn into **relief** [moderate]: threat suddenly withdrawn. Source: https://doi.org/10.1016/j.aap.2018.03.007 ; https://doi.org/10.3389/fpsyg.2017.00114
+- **anxiety** can turn into **relief** [moderate]: feared outcome avoided. Source: https://doi.org/10.1177/0956797611434590
+- **fear** can turn into **sexual desire** [weak]: arousal carried over to attraction. Source: https://doi.org/10.1037/h0037031 ; https://doi.org/10.1037/0022-3514.74.1.86
+- **nostalgia** can turn into **anxiety** [weak]: not established. Source: https://doi.org/10.1002/ejsp.1852
+- **loneliness** can turn into **nostalgia** [moderate]: memories restore a sense of connection. Source: https://doi.org/10.1037/0022-3514.91.5.975
+- **loneliness** can turn into **depressed mood** [moderate]: not established; prolonged lack of connection. Source: https://doi.org/10.1007/s00127-022-02261-7
+- **guilt** can turn into **shame** [moderate]: above-chance next state in daily life; cause unknown. Source: https://doi.org/10.1073/pnas.1616056114
+- **fatigue** can turn into **frustration** [moderate]: above-chance next state in daily life; cause unknown. Source: https://doi.org/10.1073/pnas.1616056114
+- **gloom** can turn into **sadness** [weak]: likely next state; cause unknown. Source: https://neurosciencenews.com/emotional-transitions-7004/
+- **annoyance** can turn into **distress** [weak]: likely next state; cause unknown. Source: https://neurosciencenews.com/emotional-transitions-7004/
+- **elation** can turn into **excitement** [weak]: likely next state; cause unknown. Source: https://neurosciencenews.com/emotional-transitions-7004/
+- **embarrassment** can turn into **anger** [folk claim]: anger said to cover a hidden emotion. Source: https://www.gottman.com/blog/the-anger-iceberg/
+- **loneliness** can turn into **anger** [folk claim]: anger said to cover a hidden emotion. Source: https://www.gottman.com/blog/the-anger-iceberg/
+- **anger** triggers as meta-emotion **guilt** [theoretical]: judging own anger as wrong. Source: https://doi.org/10.1037/emo0000488
+- **shame** triggers as meta-emotion **anger** [weak]: aversive reaction to own shame. Source: https://doi.org/10.1016/j.jcbs.2018.12.004
+- **joy** triggers as meta-emotion **fear** [weak]: belief that happiness invites misfortune. Source: https://doi.org/10.1111/sjop.13001 ; https://doi.org/10.1177/10436596231188361
+- **fear** contrasts with **anger** [moderate]: opposite effects on judged risk (uncertainty versus certainty). Source: https://doi.org/10.1111/1467-9280.01433
+- **guilt** contrasts with **anger** [weak]: shame-free guilt linked to less anger. Source: https://doi.org/10.1037//0022-3514.62.4.669
+- **boredom** commonly co-occurs **loneliness** [moderate]: unengaging situations; cause unknown. Source: https://doi.org/10.1037/emo0000232
+- **boredom** commonly co-occurs **anger** [moderate]: unengaging situations; cause unknown. Source: https://doi.org/10.1037/emo0000232
+- **boredom** commonly co-occurs **sadness** [moderate]: unengaging situations; cause unknown. Source: https://doi.org/10.1037/emo0000232
+- **boredom** commonly co-occurs **worry** [moderate]: unengaging situations; cause unknown. Source: https://doi.org/10.1037/emo0000232
+- **jealousy** commonly co-occurs **distrust** [moderate]: a rival threatens a valued relationship. Source: https://doi.org/10.1037//0022-3514.64.6.906
+- **jealousy** commonly co-occurs **anxiety** [moderate]: a rival threatens a valued relationship. Source: https://doi.org/10.1037//0022-3514.64.6.906
+- **jealousy** commonly co-occurs **ambivalence** [moderate]: partner seems more desirable and less trustworthy at once. Source: https://doi.org/10.1037/emo0001458
+- **envy** commonly co-occurs **feeling of inferiority** [moderate]: comparison with someone better off. Source: https://doi.org/10.1037//0022-3514.64.6.906
+- **envy** commonly co-occurs **longing** [moderate]: wanting what another person has. Source: https://doi.org/10.1037//0022-3514.64.6.906
+- **envy** commonly co-occurs **resentment** [moderate]: comparison with someone better off. Source: https://doi.org/10.1037//0022-3514.64.6.906
+- **feeling of inferiority** commonly co-occurs **benign envy** [weak]: inferiority is part of the pain that predicts this envy. Source: https://doi.org/10.1037/pspi0000118
+- **feeling of inferiority** commonly co-occurs **malicious envy** [weak]: inferiority is part of the pain that predicts this envy. Source: https://doi.org/10.1037/pspi0000118
+- **malicious envy** commonly co-occurs **schadenfreude** [moderate]: an envied person suffers a misfortune. Source: https://doi.org/10.1080/02699931.2014.961903 ; https://doi.org/10.1037/pspi0000118 ; https://doi.org/10.1177/0033294120921358
+- **benign envy** contrasts with **malicious envy** [moderate]: move oneself up versus pull the other down. Source: https://doi.org/10.1037/a0015669 ; https://doi.org/10.1177/0146167214564959
+- **gratitude** contrasts with **malicious envy** [weak]: grateful people report less of it. Source: https://doi.org/10.3389/fpsyt.2018.00139
+- **gratitude** commonly co-occurs **benign envy** [weak]: grateful people report more of it. Source: https://doi.org/10.3389/fpsyt.2018.00139
+- **gratitude** can turn into **indebtedness** [weak]: thinking about what someone important has done. Source: https://doi.org/10.1111/aphw.12155
+- **heartbreak** commonly co-occurs **sadness** [weak]: loss of a serious relationship. Source: https://doi.org/10.1177/0146167205280913
+- **heartbreak** commonly co-occurs **anger** [weak]: loss of a serious relationship. Source: https://doi.org/10.1177/0146167205280913
+- **limerence** commonly co-occurs **sadness** [weak]: intrusive fantasy about the person, strongest in this mood. Source: https://doi.org/10.1016/j.actpsy.2026.107043
+- **limerence** commonly co-occurs **loneliness** [weak]: intrusive fantasy about the person, strongest in this mood. Source: https://doi.org/10.1016/j.actpsy.2026.107043
+- **desire** can turn into **ambivalence** [moderate]: wanting someone other than the partner. Source: https://doi.org/10.1037/emo0001055
+- **romantic love** can turn into **sexual desire** [theoretical]: proposed two-way biological link between bonding and desire. Source: https://doi.org/10.1037/0033-295X.110.1.173
+- **sexual desire** can turn into **romantic love** [theoretical]: proposed two-way biological link between bonding and desire. Source: https://doi.org/10.1037/0033-295X.110.1.173
+- **friendship love** commonly co-occurs **jealousy** [weak]: a third party threatens to replace you as a friend. Source: https://doi.org/10.1037/pspi0000311
+- **homesickness** commonly co-occurs **depressed mood** [moderate]: separation from home and loved ones. Source: https://doi.org/10.1016/j.jad.2021.09.068
+- **homesickness** commonly co-occurs **anxiety** [moderate]: separation from home and loved ones. Source: https://doi.org/10.1016/j.jad.2021.09.068
+- **self-pity** commonly co-occurs **loneliness** [weak]: stressful events; cause unknown. Source: https://doi.org/10.1111/1467-6494.7102004
+- **self-pity** commonly co-occurs **anger** [weak]: anger held in and brooded over. Source: https://doi.org/10.1111/1467-6494.7102004
+- **self-compassion** contrasts with **depressed mood** [moderate]: kindness to oneself goes with fewer symptoms. Source: https://doi.org/10.1016/j.cpr.2012.06.003 ; https://doi.org/10.1037/cou0000211
+- **shame** commonly co-occurs **depressed mood** [moderate]: negative judgement of the self. Source: https://doi.org/10.1037/a0021466
+- **guilt** commonly co-occurs **depressed mood** [moderate]: self-blame, more so when exaggerated or free-floating. Source: https://doi.org/10.1037/a0021466
+- **shame** contrasts with **guilt** [moderate]: whole self judged versus one act judged. Source: https://doi.org/10.1037//0022-3514.70.6.1256 ; https://doi.org/10.1037//0022-3514.62.4.669
+- **shame** commonly co-occurs **resentment** [weak]: blame shifted outward. Source: https://doi.org/10.1037//0022-3514.62.4.669
+- **feeling of inferiority** commonly co-occurs **depressed mood** [moderate]: seeing oneself as lower in rank than others. Source: https://doi.org/10.1016/j.jad.2018.12.045
+- **emotional exhaustion** commonly co-occurs **depressed mood** [moderate]: long-term work strain; cause unknown. Source: https://doi.org/10.1016/j.ijnurstu.2021.104099
+- **regret** contrasts with **disappointment** [moderate]: opposite effects on generosity in bargaining. Source: https://doi.org/10.1080/02699931.2010.485889
+- **sympathy** contrasts with **anger** [moderate]: suffering seen as beyond versus within the person's control. Source: https://doi.org/10.1037/a0018807
+- **compassion** contrasts with **empathic pain** [weak]: caring for the sufferer versus sharing the pain. Source: https://doi.org/10.1093/scan/nst060
+- **awe** contrasts with **horror** [weak]: both break one's picture of the world: spiritual vastness versus extremity. Source: https://doi.org/10.1080/02699931.2019.1578194
+- **hatred** blends with **disgust** [weak]: similarity in reported experience (not a mixture or a time sequence). Source: https://doi.org/10.1037/emo0001056
+- **hatred** blends with **contempt** [weak]: similarity in reported experience (not a mixture or a time sequence). Source: https://doi.org/10.1037/emo0001056
+- **dread** can turn into **relief** [weak]: the dreaded event is over. Source: https://doi.org/10.1080/00224545.2024.2310545
+- **rage** can turn into **guilt** [weak]: looking back on an outburst. Source: https://doi.org/10.1002/ab.70076
+- **rage** can turn into **shame** [weak]: looking back on an outburst. Source: https://doi.org/10.1002/ab.70076
+- **rage** can turn into **regret** [weak]: looking back on an outburst. Source: https://doi.org/10.1002/ab.70076
+- **rage** can turn into **emotional numbness** [weak]: coming down from an outburst. Source: https://doi.org/10.1002/ab.70076
+- **curiosity** can turn into **regret** [moderate]: finding out what one could have won. Source: https://doi.org/10.1177/0956797620963615
+- **happiness** triggers as meta-emotion **disappointment** [weak]: judging one's own happiness as not enough. Source: https://doi.org/10.1037/a0022010
+- **insight** commonly co-occurs **pleasure** [weak]: a solution suddenly becomes clear. Source: https://doi.org/10.3389/fpsyg.2016.02077
+- **insight** commonly co-occurs **relief** [weak]: a solution suddenly becomes clear. Source: https://doi.org/10.3389/fpsyg.2016.02077
+- **insight** commonly co-occurs **surprise** [weak]: a solution suddenly becomes clear. Source: https://doi.org/10.3389/fpsyg.2016.02077
+- **frisson** commonly co-occurs **happiness** [weak]: warm chills: social closeness and love. Source: https://doi.org/10.1371/journal.pone.0224974
+- **frisson** commonly co-occurs **sadness** [weak]: cold chills: seeing someone in distress. Source: https://doi.org/10.1371/journal.pone.0224974
+- **frisson** commonly co-occurs **tenderness** [weak]: moving chills: tears and a lump in the throat. Source: https://doi.org/10.1371/journal.pone.0224974
+- **frisson** commonly co-occurs **being moved** [weak]: moving chills: tears and a lump in the throat. Source: https://doi.org/10.1371/journal.pone.0224974
+- **sadness** commonly co-occurs **pleasure** [moderate]: sad music enjoyed, partly through being moved. Source: https://doi.org/10.3389/fpsyg.2017.00439 ; https://doi.org/10.1371/journal.pone.0299115
+- **fear** commonly co-occurs **excitement** [weak]: frightening scenes watched in safety. Source: https://doi.org/10.1038/s41598-024-53533-y
+- **shame** commonly co-occurs **embarrassment** [weak]: both involve seeing oneself, or being seen, in a bad light; the same event can bring up both. Source: https://doi.org/10.1002/jad.12425 ; https://doi.org/10.1037//0022-3514.70.6.1256
+- **shame** commonly co-occurs **anxiety** [moderate]: fear of being judged badly may feed both; the studies do not establish the mechanism. Source: https://doi.org/10.1016/j.janxdis.2018.07.005 ; https://doi.org/10.1037/abn0001054
+- **guilt** commonly co-occurs **compassion** [weak]: concern for the person who was hurt may support both; the studies do not test this at one moment. Source: https://doi.org/10.1016/j.jrp.2009.12.005
+- **malicious envy** commonly co-occurs **anger** [weak]: the hostile (malicious) form of envy includes ill will toward the envied person. Source: https://doi.org/10.1017/s1352465819000614 ; https://doi.org/10.1037/pspi0000118 ; https://doi.org/10.1037/0033-2909.133.1.46
+- **anxiety** commonly co-occurs **depressed mood** [moderate]: the two rise together from moment to moment; the cause is not established. Source: https://doi.org/10.1016/j.jad.2024.06.064 ; https://doi.org/10.1037/bul0000111
+- **anxiety** can turn into **depressed mood** [moderate]: earlier anxiety symptoms predict later depressive symptoms, and the reverse; the mechanism is not established. Source: https://doi.org/10.1037/bul0000111 ; https://doi.org/10.1016/j.jad.2024.06.064
+- **love** can turn into **grief** [weak]: When someone we are close to dies, the bond does not switch off, so closeness is followed by yearning and grief. Source: https://doi.org/10.1093/geronb/55.4.s197 ; https://doi.org/10.2190/OM.61.2.a ; https://doi.org/10.1080/13607860903046503
+- **love** blends with **compassion** = **compassionate love** [weak]: Caring for someone's good includes being moved by their suffering and wanting to help. Source: https://doi.org/10.5502/ijw.v16i2.5599
+- **grief** commonly co-occurs **sadness** [moderate]: Sadness is one of the feelings that make up grief, and it tends to come with yearning and thoughts of the person. Source: https://doi.org/10.1016/j.comppsych.2025.152660 ; https://doi.org/10.1037/abn0000287
+- **grief** commonly co-occurs **amusement** [weak]: Moments of humour and laughter still happen during mourning, often with other people, and may give a short break from distress. Source: https://doi.org/10.2190/om.58.2.a ; https://doi.org/10.1037//0022-3514.73.4.687 ; https://doi.org/10.1093/geronb/59.4.p168
+- **longing** commonly co-occurs **depressed mood** [weak]: Missing someone who cannot come back brings sadness, and both are common in the months after a death. Source: https://doi.org/10.1001/jama.297.7.716 ; https://doi.org/10.1016/j.comppsych.2025.152660 ; https://doi.org/10.1017/S0033291718001769 ; https://doi.org/10.1037/fam0001335
+- **relief** triggers as meta-emotion **guilt** [weak]: After a hard period of caregiving, a person may feel relieved that it is over and then feel guilty about being relieved. Source: https://doi.org/10.1177/13872877251365218
+- **relief** commonly co-occurs **sorrow** [weak]: A death can end suffering and heavy care while still being a painful loss, so both feelings can be present in the same period. Source: https://doi.org/10.1016/j.jagp.2018.10.018 ; https://doi.org/10.1080/13607860903046503 ; https://doi.org/10.1080/07481187.2019.1648331 ; https://doi.org/10.1177/13872877251365218
+
+Blends proposed in Plutchik's theory, not tested findings [theoretical]: anticipation + joy = optimism; anticipation + trust = hope; anticipation + fear = anxiety; joy + trust = love; joy + fear = guilt; joy + surprise = delight; trust + fear = submission; trust + surprise = curiosity; trust + sadness = sentimentality; fear + surprise = awe; fear + sadness = despair; fear + disgust = shame; surprise + sadness = disapproval; surprise + disgust = disbelief; surprise + anger = outrage; sadness + disgust = remorse; sadness + anger = envy; sadness + anticipation = pessimism; disgust + anger = contempt; disgust + anticipation = cynicism; disgust + joy = morbidness; anger + anticipation = aggressiveness; anger + joy = pride; anger + trust = dominance. Source: https://en.wikipedia.org/wiki/Emotion_classification ; https://doi.org/10.1177/0049124109335790
+
+## Feelings: general
+
+### Ambivalent and body states
+
+- **ambivalence** (mixed, medium): I feel two ways about this. Often follows: Good and bad reasons pulling at once. Urge: Hesitate, delay deciding. Compare with: confusion, bittersweetness.
+- **pain** (unpleasant, stirred up): Something is hurting me. Often follows: Actual or threatened bodily damage. Urge: Withdraw, guard, seek relief. Compare with: distress, hurt feelings.
+- **hunger** (unpleasant, medium): My body needs food. Often follows: Need for food. Urge: Seek and eat food. Compare with: craving, thirst.
+- **thirst** (unpleasant, medium): My body needs water. Often follows: Need for water. Urge: Seek and drink water. Compare with: hunger, craving.
+- **fatigue** (unpleasant, calm): I need rest. Often follows: Exertion, illness, lack of sleep. Urge: Stop, sleep. Compare with: lethargy, boredom.
+- **stress** (unpleasant, stirred up): Pressure is straining me, body and mind. Often follows: Demands exceed what one can manage. Urge: Mobilise, then exhaust. Compare with: anxiety, distress.
+- **emotional exhaustion** (unpleasant, calm): Feeling drained, with nothing left to give. Often follows: Long periods of emotional demand, such as work or caring. Urge: Pull back, rest, become distant. Compare with: fatigue, stress, depressed mood.
+
+### Anger
+
+- **anger** (unpleasant, stirred up): You wronged me or are in my way. Often follows: An unfair or blocked goal, an insult, someone to blame. Urge: Confront, push back, demand change. Compare with: hatred, frustration, outrage.
+- **annoyance** (unpleasant, medium): This is a nuisance. Often follows: Minor nuisances and interruptions. Urge: Complain, sigh, remove the cause. Compare with: anger, frustration, impatience.
+- **frustration** (unpleasant, stirred up): Why will this not work? Often follows: A goal is blocked despite effort. Urge: Try harder, vent, give up. Compare with: anger, disappointment, annoyance.
+- **impatience** (unpleasant, stirred up): This is taking too long. Often follows: Waiting or slowness. Urge: Hurry, interrupt, act early. Compare with: annoyance, eagerness.
+- **grumpiness** (unpleasant, medium): Everything is irritating. Often follows: Poor sleep, hunger, many small irritations. Urge: Snap, grumble. Compare with: annoyance, gloom.
+- **rage** (unpleasant, stirred up): Anger beyond control. Often follows: Severe provocation, humiliation or threat. Urge: Shout, attack, break things. Compare with: anger, hostility.
+- **outrage** (unpleasant, stirred up): That is morally intolerable. Often follows: A serious violation of moral standards. Urge: Protest, punish, rally others. Compare with: indignation, anger, disgust.
+- **indignation** (unpleasant, stirred up): That is not right. Often follows: Unfair or undignified treatment of self or others. Urge: Object, insist on respect. Compare with: outrage, resentment.
+- **resentment** (unpleasant, medium): A lingering sense of having been wronged. Often follows: Unrepaired unfairness; another's undeserved advantage. Urge: Ruminate, withhold goodwill. Compare with: bitterness, envy, anger.
+- **bitterness** (unpleasant, medium): I was cheated and it still hurts. Often follows: Lasting injustice or disappointment. Urge: Complain, distrust. Compare with: resentment, cynicism.
+- **hostility** (unpleasant, stirred up): You are against me. Often follows: A perceived opponent. Urge: Oppose, provoke. Compare with: anger, hatred.
+- **hatred** (unpleasant, stirred up): You are bad and should be gone. Often follows: A person or group seen as evil by nature. Urge: Destroy, exclude, avoid. Compare with: anger, contempt, disgust.
+- **vengefulness** (unpleasant, stirred up): You must pay for this. Often follows: An injury that seems unpunished. Urge: Plan and carry out payback. Compare with: resentment, spite, hatred.
+- **spite** (unpleasant, medium): I want you worse off, even at my own cost. Often follows: A rival or petty slight. Urge: Obstruct, hurt in small ways. Compare with: vengefulness, envy.
+- **disapproval** (unpleasant, medium): You should not have done that. Often follows: Conduct that breaks one's standards. Urge: Frown, criticise, advise against. Compare with: contempt, indignation.
+
+### Awe
+
+- **awe** (mixed, medium): I am small before something great. Often follows: Something vast that exceeds one's usual understanding: nature, genius, the sacred. Urge: Fall silent, look up, rethink. Compare with: wonder, admiration, fear.
+- **wonder** (pleasant, medium): How marvellous; how can this be? Often follows: Something beautiful or extraordinary that invites questions. Urge: Gaze, inquire, linger. Compare with: awe, curiosity, amazement.
+- **admiration** (pleasant, medium): That is excellent; I would like to be like that. Often follows: Another person's skill, talent or achievement. Urge: Praise, learn, emulate. Compare with: awe, elevation, envy.
+- **elevation** (pleasant, medium): Uplift at human goodness; warmth in the chest. Often follows: Witnessing kindness, courage or moral beauty. Urge: Help others, be a better person. Compare with: admiration, gratitude, kama muta.
+- **aesthetic appreciation** (pleasant, calm): This is beautiful. Often follows: Beauty in art, design or nature. Urge: Contemplate, revisit, preserve. Compare with: pleasure, awe, wonder.
+- **inspiration** (pleasant, stirred up): Being stirred by something beyond yourself and moved to act on it. Often follows: Meeting an idea, person or work that shows something better. Urge: Create, express, carry the idea out. Compare with: admiration, elevation, enthusiasm.
+- **humility** (mixed, calm): I am not the centre, and others matter too. Often follows: Success one owes partly to others, or a reminder of one's limits. Urge: Credit and celebrate others, listen. Compare with: gratitude, awe, shame.
+- **respect** (pleasant, calm): You matter, and I should treat you accordingly. Often follows: Recognising another person's worth, fairness or good conduct. Urge: Listen, be considerate, follow the example. Compare with: admiration, elevation, awe.
+
+### Boredom
+
+- **boredom** (unpleasant, calm): I want to be engaged but cannot be. Often follows: Monotony, or nothing that engages the mind. Urge: Look for something else, fidget. Compare with: apathy, interest, impatience.
+- **apathy** (unpleasant, calm): I do not care. Often follows: Exhaustion, futility, prolonged stress. Urge: Do nothing. Compare with: boredom, depressed mood.
+- **lethargy** (unpleasant, calm): No energy to act. Often follows: Tiredness, heat, low mood. Urge: Rest, delay. Compare with: fatigue, apathy.
+- **emotional numbness** (unpleasant, calm): Feelings seem muted or out of reach, especially warm ones. Often follows: The aftermath of trauma or overwhelming feeling. Urge: Detach, go through the motions. Compare with: apathy, emptiness, shock.
+
+### Calm
+
+- **calmness** (pleasant, calm): Nothing needs doing; all is well. Often follows: Safety, quiet, absence of demands. Urge: Rest, breathe slowly, stay put. Compare with: contentment, serenity.
+- **contentment** (pleasant, calm): I do not need more than this. Often follows: Having enough; a comfortable present. Urge: Savour, linger. Compare with: satisfaction, calmness, joy.
+- **serenity** (pleasant, calm): Deep, undisturbed peace. Often follows: Nature, meditation, acceptance of circumstances. Urge: Be still, accept. Compare with: calmness, contentment.
+- **relief** (pleasant, calm): The threat has passed. Often follows: A feared or painful thing ends or does not happen. Urge: Exhale, relax, laugh or cry. Compare with: satisfaction, joy.
+- **acceptance** (mixed, calm): I can let this feeling be, without judging it. Often follows: An unchangeable situation or a person as they are. Urge: Stop resisting, make room. Compare with: serenity, trust.
+
+### Compassion
+
+- **compassion** (mixed, medium): You are hurting and I want it to ease. Often follows: Another's suffering. Urge: Help, comfort, protect. Compare with: sympathy, pity, empathic pain.
+- **sympathy** (mixed, calm): I feel sorrow for you. Often follows: Another's misfortune. Urge: Console, express concern. Compare with: compassion, pity, empathic pain.
+- **pity** (unpleasant, calm): Sorrow for you, often from above. Often follows: Misfortune of someone seen as worse off. Urge: Give, or keep a distance. Compare with: sympathy, compassion, contempt.
+- **empathic pain** (unpleasant, stirred up): Your pain hurts me too. Often follows: Watching someone get hurt. Urge: Wince, look away, help. Compare with: compassion, vicarious embarrassment.
+- **happy-for** (pleasant, medium): Pleasure at another's good news. Often follows: Good fortune of someone one cares about. Urge: Congratulate, celebrate with them. Compare with: mudita, joy, envy.
+- **self-compassion** (mixed, calm): A caring attitude toward yourself when things go wrong. Often follows: Your own failure, flaw or suffering. Urge: Soothe yourself, try again. Compare with: compassion, acceptance, self-pity.
+
+### Desire and longing
+
+- **desire** (mixed, medium): I want this. Often follows: Something attractive and not yet possessed. Urge: Pursue, obtain. Compare with: craving, longing, hope.
+- **sexual desire** (pleasant, stirred up): Wanting sexual contact. Often follows: An attractive person, touch, fantasy. Urge: Approach, flirt, touch. Compare with: romantic love, desire.
+- **craving** (mixed, stirred up): I need this now. Often follows: Cues for food, drugs or habits; deprivation. Urge: Seek and consume. Compare with: desire, hunger.
+- **longing** (mixed, medium): An ache for what is missing. Often follows: Someone or something absent or out of reach. Urge: Reach out, daydream, return. Compare with: nostalgia, saudade, desire.
+- **nostalgia** (mixed, calm): Warm, wistful affection for the past. Often follows: Reminders of one's past: smells, songs, photos. Urge: Reminisce, reconnect. Compare with: longing, bittersweetness, homesickness.
+- **homesickness** (unpleasant, medium): I miss where I belong. Often follows: Separation from home and familiar people. Urge: Call home, go back. Compare with: longing, loneliness, hiraeth.
+
+### Disgust
+
+- **disgust** (unpleasant, stirred up): Keep that away from me. Often follows: Rot, bodily waste, contamination; also moral taint. Urge: Recoil, spit out, clean. Compare with: contempt, loathing, horror.
+- **loathing** (unpleasant, stirred up): Intense, sustained disgust. Often follows: Something or someone utterly repellent. Urge: Shun, expel. Compare with: disgust, hatred.
+- **contempt** (unpleasant, medium): You are beneath me. Often follows: Someone judged inferior or unworthy. Urge: Look down on, ignore, exclude. Compare with: disgust, hatred, anger.
+- **cynicism** (unpleasant, calm): People are only out for themselves. Often follows: Repeated hypocrisy or betrayal. Urge: Mock, disengage. Compare with: contempt, pessimism.
+
+### Envy and rivalry
+
+- **envy** (unpleasant, medium): You have what I want. Often follows: Another has something one lacks and wants. Urge: Strive for it, or pull the other down. Compare with: jealousy, resentment, admiration.
+- **jealousy** (unpleasant, stirred up): I may lose you to someone else. Often follows: A rival threatens a valued relationship. Urge: Guard, compete, check up. Compare with: envy, insecurity, anger.
+- **benign envy** (mixed, medium): I want that too. Often follows: Someone has an advantage that seems deserved and within reach. Urge: Work to level up. Compare with: envy, admiration, malicious envy.
+- **malicious envy** (unpleasant, stirred up): They should not have that. Often follows: Someone has an advantage that seems undeserved. Urge: Pull the other person down. Compare with: envy, resentment, schadenfreude.
+
+### Fear
+
+- **fear** (unpleasant, stirred up): I am in danger. Often follows: A specific danger that is present or close. Urge: Flee, freeze, hide or defend. Compare with: anxiety, terror, startle.
+- **anxiety** (unpleasant, stirred up): Something bad might happen. Often follows: An uncertain, possible threat. Urge: Scan for danger, avoid, seek reassurance. Compare with: fear, worry, nervousness.
+- **terror** (unpleasant, stirred up): I may die. Often follows: Overwhelming, immediate danger. Urge: Freeze, flee, scream. Compare with: horror, panic, fear.
+- **panic** (unpleasant, stirred up): I must get out now. Often follows: Sudden overwhelming threat or loss of control. Urge: Bolt, gasp, act without thinking. Compare with: terror, anxiety.
+- **horror** (unpleasant, stirred up): This should not exist. Often follows: Something gruesome or morally monstrous. Urge: Recoil, stare, be unable to look away. Compare with: terror, disgust, shock.
+- **dread** (unpleasant, stirred up): It is coming and I cannot stop it. Often follows: An unavoidable bad event ahead. Urge: Delay, brace oneself. Compare with: anxiety, apprehension.
+- **apprehension** (unpleasant, medium): This may not go well. Often follows: A mildly threatening prospect. Urge: Hesitate, be careful. Compare with: anxiety, unease, worry.
+- **worry** (unpleasant, medium): What if...? Often follows: Unresolved problems, loved ones at risk. Urge: Think it over repeatedly, check. Compare with: anxiety, apprehension.
+- **nervousness** (unpleasant, stirred up): I might not do well. Often follows: Performance, evaluation, first meetings. Urge: Fidget, rehearse, avoid. Compare with: anxiety, excitement.
+- **unease** (unpleasant, medium): I do not feel right about this. Often follows: Something is subtly wrong. Urge: Stay alert, leave. Compare with: apprehension.
+- **alarm** (unpleasant, stirred up): Danger: attend now. Often follows: A sudden warning or threat signal. Urge: Look up, warn others. Compare with: fear, startle.
+- **suspense** (mixed, stirred up): I need to know what happens. Often follows: An important outcome still undecided. Urge: Keep watching, hold one's breath. Compare with: anticipation, anxiety.
+- **insecurity** (unpleasant, medium): I may not be good enough or safe. Often follows: Comparison, criticism, unstable bonds. Urge: Seek reassurance, hide weakness. Compare with: anxiety, shame, jealousy.
+- **agitation** (unpleasant, stirred up): I cannot settle. Often follows: Overload, conflict, urgency. Urge: Pace, fidget. Compare with: nervousness, impatience.
+- **vigilance** (mixed, stirred up): Stay alert. Often follows: Possible threat or something awaited. Urge: Watch closely. Compare with: anticipation.
+- **distrust** (unpleasant, medium): Expecting bad faith from another person. Often follows: Signs that someone may deceive or harm you. Urge: Guard, check, keep your distance. Compare with: trust, cynicism, insecurity.
+- **eeriness** (unpleasant, medium): This is not right, and I cannot say why. Often follows: Something almost, but not quite, human or normal. Urge: Look again, keep away. Compare with: unease, fear, disgust.
+
+### Hope
+
+- **hope** (pleasant, medium): It could still turn out well. Often follows: A wanted outcome is possible but not certain. Urge: Persist, plan, wait, pray. Compare with: optimism, anticipation, fear.
+- **optimism** (pleasant, medium): The future looks good. Often follows: General expectation that things will go well. Urge: Take on tasks, persevere. Compare with: hope, confidence.
+- **anticipation** (mixed, medium): Something is coming, and I look ahead with pleasure or worry. Often follows: A known event is approaching. Urge: Prepare, look ahead, imagine. Compare with: excitement, hope, suspense.
+- **eagerness** (pleasant, stirred up): I cannot wait to start. Often follows: A wanted opportunity is close. Urge: Lean in, volunteer. Compare with: enthusiasm, anticipation, impatience.
+- **confidence** (pleasant, medium): I can handle this. Often follows: Evidence of one's own ability or of support. Urge: Take the lead, attempt hard things. Compare with: optimism, pride, determination.
+- **determination** (mixed, stirred up): I will see this through. Often follows: A valued goal meets an obstacle. Urge: Persist, exert effort, confront. Compare with: confidence, enthusiasm.
+
+### Interest
+
+- **interest** (pleasant, medium): This is worth my attention. Often follows: Something new, complex or relevant that seems graspable. Urge: Look closer, explore, ask. Compare with: curiosity, fascination, boredom.
+- **curiosity** (pleasant, medium): I want to find out. Often follows: A gap between what one knows and wants to know. Urge: Search, question, investigate. Compare with: interest, confusion, fascination.
+- **fascination** (pleasant, medium): I cannot stop attending to this. Often follows: Something richly absorbing that keeps yielding more. Urge: Stay with it, dig deeper. Compare with: curiosity, entrancement, awe.
+- **entrancement** (pleasant, calm): Being spellbound; losing track of self and time. Often follows: Music, story, performance or beauty. Urge: Remain still and absorbed. Compare with: fascination, ecstasy, awe.
+- **confusion** (unpleasant, medium): I do not understand this yet. Often follows: Information that conflicts or will not fit together. Urge: Re-check, ask for help, or give up. Compare with: curiosity, doubt, surprise.
+- **doubt** (mixed, medium): I am not sure this is so. Often follows: Weak or conflicting evidence. Urge: Withhold judgement, test, hesitate. Compare with: confusion.
+- **insight** (pleasant, stirred up): Now I see it: the 'aha' feeling. Often follows: The pieces of a problem suddenly fit. Urge: Tell someone, apply it. Compare with: delight, relief, surprise.
+- **flow** (pleasant, medium): Complete absorption in what you are doing; time slips by. Often follows: A challenging task that matches your skill. Urge: Keep going, shut out distraction. Compare with: interest, entrancement, satisfaction.
+
+### Joy
+
+- **joy** (pleasant, stirred up): Things are going well for me, right now. Often follows: Something good happens or a goal is reached. Urge: Approach, share, celebrate, play. Compare with: contentment, elation, excitement.
+- **cheerfulness** (pleasant, medium): A sunny, sociable, low-stakes gladness. Often follows: Pleasant company, good news, a light day. Urge: Smile, joke, socialise. Compare with: joy, playfulness.
+- **delight** (pleasant, medium): Keen pleasure at something better than expected. Often follows: A pleasing surprise or charming detail. Urge: Savour, exclaim, point it out to others. Compare with: joy, pleasure, amazement.
+- **elation** (pleasant, stirred up): High-energy joy; being lifted up. Often follows: A major success or wonderful news. Urge: Jump, shout, tell everyone. Compare with: joy, ecstasy, triumph.
+- **ecstasy** (pleasant, stirred up): Joy so strong it crowds out everything else. Often follows: Peak experiences: love, music, religion, celebration. Urge: Surrender to the moment. Compare with: elation, entrancement, tarab.
+- **amusement** (pleasant, medium): This is funny and safe. Often follows: Something funny, incongruous or playful but harmless. Urge: Laugh, share the joke. Compare with: playfulness, joy, schadenfreude.
+- **playfulness** (pleasant, stirred up): The urge to have fun for its own sake. Often follows: Safe surroundings and a willing partner. Urge: Tease, chase, pretend, experiment. Compare with: amusement, excitement.
+- **excitement** (pleasant, stirred up): Something good and stimulating is happening or about to. Often follows: A desirable event is near or under way. Urge: Move, talk fast, rush towards it. Compare with: anticipation, elation, enthusiasm, nervousness.
+- **exhilaration** (pleasant, stirred up): The bodily thrill of intense stimulation. Often follows: Speed, height, risk under control. Urge: Go again, push further. Compare with: excitement, fear, elation.
+- **enthusiasm** (pleasant, stirred up): Eager energy directed at something valued. Often follows: A project, idea or cause one believes in. Urge: Join in, promote, work hard. Compare with: eagerness, interest, excitement.
+- **pleasure** (pleasant, medium): This feels good. Often follows: Agreeable sensation or activity, such as taste, warmth or touch. Urge: Continue, repeat, savour. Compare with: satisfaction, delight.
+- **satisfaction** (pleasant, calm): It worked out; enough has been achieved. Often follows: A need is met or a hoped-for result arrives. Urge: Pause, savour, stop striving. Compare with: contentment, pride, relief.
+- **happiness** (pleasant, calm): A broader state than joy: pleasant feeling over time, or the judgement that life is good. Often follows: Life going well, or a run of good moments. Urge: Enjoy, connect, keep going. Compare with: joy, contentment, satisfaction.
+
+### Love
+
+- **love** (pleasant, medium): You matter deeply to me. Often follows: Closeness, care and value felt for a person, animal, place or thing. Urge: Be near, protect, give. Compare with: affection, romantic love, tenderness.
+- **affection** (pleasant, calm): Warm fondness. Often follows: Familiar, likeable company. Urge: Hug, spend time, be kind. Compare with: love, tenderness, liking.
+- **liking** (pleasant, calm): I am favourably disposed to this. Often follows: Agreeable qualities or familiarity. Urge: Approach, choose again. Compare with: affection, interest.
+- **tenderness** (pleasant, calm): A soft, protective warmth. Often follows: Someone small, vulnerable or dear. Urge: Caress, nurture, protect. Compare with: affection, compassion.
+- **adoration** (pleasant, medium): Love mixed with worshipful delight. Often follows: A person, baby or animal seen as wonderful. Urge: Gaze, cuddle, serve. Compare with: admiration, love, infatuation.
+- **romantic love** (pleasant, stirred up): Longing for union with one special person. Often follows: A particular person who is desired and idealised. Urge: Court, bond, be exclusive. Compare with: infatuation, sexual desire, love.
+- **infatuation** (mixed, stirred up): Intense, idealising, often brief attraction. Often follows: A new or barely known attractive person. Urge: Think of them constantly, seek contact. Compare with: romantic love, adoration.
+- **trust** (pleasant, calm): I can rely on you. Often follows: Reliability, honesty, good past experience. Urge: Confide, cooperate, lower one's guard. Compare with: acceptance, affection.
+- **gratitude** (pleasant, calm): You gave me something of value. Often follows: Someone intentionally does one good. Urge: Thank, repay, pass it on. Compare with: elevation, love.
+- **sentimentality** (mixed, calm): Soft, indulgent tenderness about people or the past. Often follows: Keepsakes, songs, family occasions. Urge: Reminisce, keep mementos. Compare with: nostalgia, tenderness.
+- **being moved** (mixed, medium): Joy and sadness stirred together by something that matters deeply. Often follows: Meaningful events, such as reunions, farewells, births and acts of kindness. Urge: Tear up, draw close, hold on to what matters. Compare with: kama muta, bittersweetness, tenderness.
+- **indebtedness** (mixed, calm): I owe you something in return. Often follows: Receiving a favour that calls for a return. Urge: Repay, feel obliged. Compare with: gratitude, guilt.
+- **limerence** (mixed, stirred up): Involuntary, obsessive longing for one person, usually not returned. Often follows: Uncertainty about whether one particular person returns your feelings. Urge: Fantasise, check for signs, seek contact. Compare with: infatuation, longing, romantic love.
+- **parental love** (pleasant, medium): Focused, protective love for one's own child. Often follows: Your child, especially when small, close or in need. Urge: Protect, nurture, stay close. Compare with: tenderness, love, naklik.
+- **friendship love** (pleasant, calm): Warm attachment to a friend, without romance. Often follows: Time, trust and help shared with a chosen friend. Urge: Spend time, help, confide. Compare with: affection, trust, companionate love.
+- **companionate love** (pleasant, calm): Comforting emotional bond that takes time to build. Often follows: A long, reliable shared life with a partner. Urge: Support, share, stay. Compare with: romantic love, affection, friendship love.
+- **felt security** (pleasant, calm): Sense of being safe and supported by another person. Often follows: Knowing that someone dependable is there for you. Urge: Explore, seek comfort when needed. Compare with: trust, calmness, insecurity.
+- **devotion** (pleasant, medium): Loving surrender to what is highest. Often follows: Worship, song or remembrance of God or something held sacred. Urge: Worship, serve, sing, give. Compare with: adoration, awe, gratitude.
+
+### Pride
+
+- **pride** (pleasant, medium): I, or we, did well. Often follows: An achievement or quality that reflects well on oneself or one's group. Urge: Stand tall, show, aim higher. Compare with: hubris, triumph, satisfaction.
+- **triumph** (pleasant, stirred up): I won. Often follows: Winning against opposition or difficulty. Urge: Raise the arms, shout, celebrate. Compare with: pride, elation.
+- **hubris** (pleasant, medium): I am better than you. Often follows: Seeing oneself as superior overall. Urge: Boast, dismiss others. Compare with: pride, contempt.
+
+### Sadness
+
+- **sadness** (unpleasant, calm): Something I value is gone. Often follows: Loss, failure, separation. Urge: Slow down, withdraw, cry, seek comfort. Compare with: grief, disappointment, melancholy.
+- **grief** (unpleasant, stirred up): Someone or something irreplaceable is gone. Often follows: Death or another irreversible loss. Urge: Cry out, search, mourn. Compare with: sadness, sorrow, longing.
+- **sorrow** (unpleasant, calm): Deep, settled sadness. Often follows: Serious misfortune, one's own or shared. Urge: Lament, reflect. Compare with: grief, sadness.
+- **melancholy** (mixed, calm): Gentle, thoughtful, sometimes enjoyed sadness. Often follows: Reflection, solitude, rain, old music; often no clear cause. Urge: Brood, reflect, create. Compare with: sadness, nostalgia, gloom.
+- **pensiveness** (mixed, calm): Serious, slightly sad reflection. Often follows: Quiet, unresolved matters. Urge: Think, withdraw a little. Compare with: melancholy, sadness.
+- **gloom** (unpleasant, calm): Everything looks dim. Often follows: Bad prospects, dark surroundings. Urge: Mope, withdraw. Compare with: melancholy, depressed mood, pessimism.
+- **depressed mood** (unpleasant, calm): Persistent low mood and loss of interest. Often follows: Accumulated loss or stress, or no evident cause. Urge: Withdraw, stop trying. Compare with: sadness, despair, apathy.
+- **disappointment** (unpleasant, calm): It was not what I hoped for. Often follows: A hoped-for outcome fails to arrive. Urge: Lower expectations, give up or retry. Compare with: regret, sadness, frustration.
+- **dismay** (unpleasant, medium): Oh no, it has happened. Often follows: Bad news or a feared outcome confirmed. Urge: Sink, reconsider. Compare with: disappointment, shock.
+- **discouragement** (unpleasant, calm): My efforts are not working. Often follows: Repeated setbacks. Urge: Give up, need encouragement. Compare with: disappointment, despair, helplessness.
+- **despair** (unpleasant, calm): All hope is gone. Often follows: No way out can be seen. Urge: Collapse, stop trying. Compare with: helplessness, grief, depressed mood.
+- **helplessness** (unpleasant, calm): Nothing I do will help. Often follows: A bad situation one cannot influence. Urge: Give in, call for help. Compare with: despair, fear.
+- **anguish** (unpleasant, stirred up): Severe mental suffering. Often follows: Extreme loss, betrayal or torn loyalties. Urge: Cry out, writhe, seek escape. Compare with: grief, despair, distress.
+- **distress** (unpleasant, stirred up): This is bad and too much. Often follows: A harmful or undesirable event. Urge: Seek relief or help. Compare with: anxiety, sadness, anguish.
+- **hurt feelings** (unpleasant, medium): You do not value me as I thought. Often follows: Rejection, criticism or neglect by someone who matters. Urge: Withdraw, cry, or retaliate. Compare with: sadness, anger, humiliation.
+- **loneliness** (unpleasant, calm): I am disconnected from others. Often follows: Fewer or poorer relationships than one wants. Urge: Seek company, or withdraw. Compare with: sadness, homesickness.
+- **regret** (unpleasant, medium): I wish I had chosen differently. Often follows: A choice that turned out worse than the alternative. Urge: Undo, choose better next time. Compare with: remorse, guilt, disappointment.
+- **bittersweetness** (mixed, medium): Happy and sad together. Often follows: Endings, graduations, last visits. Urge: Savour, cry and smile. Compare with: nostalgia, mono no aware.
+- **pessimism** (unpleasant, calm): It will probably go wrong. Often follows: General expectation of bad outcomes. Urge: Hold back, prepare for the worst. Compare with: gloom, cynicism, optimism.
+- **heartbreak** (unpleasant, stirred up): Pain at losing a loved partner or being turned down. Often follows: A breakup, or love that is not returned. Urge: Protest, withdraw, seek contact. Compare with: grief, longing, hurt feelings.
+- **self-pity** (unpleasant, calm): Feeling sorry for yourself. Often follows: Stress or misfortune that feels unfair to you. Urge: Brood, seek sympathy. Compare with: sadness, resentment, loneliness.
+- **emptiness** (unpleasant, calm): A hollow sense of disconnection from self and others. Often follows: Feeling cut off from yourself and other people. Urge: Detach, look for something to fill it. Compare with: loneliness, apathy, emotional numbness.
+- **betrayal** (unpleasant, stirred up): The person I trusted chose to harm me. Often follows: Someone trusted deliberately does harm: a lie, a broken confidence, infidelity. Urge: Pull away, confront, go over it again and again, or seek revenge. Compare with: hurt feelings, distrust, anger, grief.
+- **disillusionment** (unpleasant, medium): Something I built my view of the world on was not true. Often follows: Discovering that a person, cause or belief is not what one thought. Urge: Question, withdraw commitment, look for new meaning. Compare with: disappointment, cynicism, confusion.
+
+### Shame
+
+- **shame** (unpleasant, medium): I am bad or lesser. Often follows: Being seen, or seeing oneself, as falling short. Urge: Hide, shrink, disappear. Compare with: guilt, embarrassment, humiliation.
+- **guilt** (unpleasant, medium): I did a bad thing. Often follows: A specific act that harmed someone or broke a rule. Urge: Confess, apologise, repair. Compare with: shame, remorse, regret.
+- **remorse** (unpleasant, medium): I deeply wish I had not done that. Often follows: Serious harm one has caused. Urge: Atone, make amends. Compare with: guilt, regret.
+- **embarrassment** (unpleasant, stirred up): I look foolish right now. Often follows: A social slip or unwanted attention. Urge: Blush, look away, laugh it off. Compare with: shame, awkwardness, shyness.
+- **humiliation** (unpleasant, stirred up): You have lowered me. Often follows: Being degraded by others, often unfairly. Urge: Withdraw, or seek revenge. Compare with: shame, hurt feelings, anger.
+- **awkwardness** (unpleasant, medium): I do not know how to act here. Often follows: Unclear or clumsy social situations. Urge: Fidget, make small talk, leave. Compare with: embarrassment, shyness.
+- **shyness** (unpleasant, medium): I am wary of being seen. Often follows: Strangers, authority, attention. Urge: Hang back, stay quiet. Compare with: awkwardness, nervousness.
+- **feeling of inferiority** (unpleasant, medium): I, or we, fall short of others. Often follows: Unfavourable comparison with another person or group. Urge: Withdraw, strive, or resent the other. Compare with: insecurity, shame, envy.
+
+### Surprise
+
+- **surprise** (mixed, stirred up): That is not what I predicted. Often follows: Something unexpected. Urge: Stop, orient, update beliefs. Compare with: startle, amazement, shock.
+- **amazement** (pleasant, stirred up): I can hardly believe it. Often follows: Something far beyond expectation, often good. Urge: Stare, exclaim. Compare with: surprise, wonder, awe.
+- **disbelief** (mixed, medium): This cannot be right. Often follows: News that clashes with what one takes to be true. Urge: Double-check, deny. Compare with: shock, doubt, amazement.
+- **shock** (unpleasant, stirred up): A blow to how I thought things were. Often follows: A sudden, severe, usually bad event. Urge: Freeze, go numb, struggle to respond. Compare with: surprise, horror, disbelief.
+- **startle** (unpleasant, stirred up): A reflex jolt before any thought. Often follows: Loud noise, sudden movement. Urge: Blink, flinch, jump. Compare with: surprise, fear.
+
+---
+Emotion Quilt by Divij P. Modi, CC BY 4.0. https://github.com/divijmodi/emotion-quilt
+End of file: 218 feelings, 200 links, 39 claims.

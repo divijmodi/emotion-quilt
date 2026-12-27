@@ -24,6 +24,27 @@ The map is a single file, so you can also download `docs/index.html` and use it 
 
 **Whether something you've heard is true.** "Venting gets anger out" is not supported: across 154 studies, calming activities lowered anger, and arousing ones did nothing overall.
 
+## Add it to your AI
+
+**Any AI that can open links.** Paste this into a chat:
+
+```text
+Read https://divijmodi.github.io/emotion-quilt/ai.txt and use it whenever I ask about feelings.
+```
+
+This usually lasts for that chat only. If your AI can't open the link, or reads only part of it, use the next option.
+
+**ChatGPT, Claude or Gemini, to keep it.** Download [`ai.txt`](https://divijmodi.github.io/emotion-quilt/ai.txt), add it to a Project (ChatGPT or Claude) or a Gem (Gemini), and put this in the instructions: *Follow ai.txt whenever I ask about feelings.*
+
+**Claude Code.** Run these two commands. It stays installed until you remove it.
+
+```
+claude plugin marketplace add divijmodi/emotion-quilt
+claude plugin install emotion-quilt@emotion-quilt
+```
+
+**What it adds:** sources, evidence ratings, and feeling-words from particular cultures. In our own small blind tests, an earlier version did not make an AI's answers clearly better overall. It does not give an AI feelings.
+
 ## What's inside
 
 | File | What it holds |
@@ -33,6 +54,8 @@ The map is a single file, so you can also download `docs/index.html` and use it 
 | [`data/claims.csv`](data/claims.csv) | 39 popular claims about emotion, each with a verdict and source |
 | [`data/emotions.json`](data/emotions.json) | The feelings and links together, for code |
 | [`docs/index.html`](docs/index.html) | The interactive map |
+| [`docs/ai.txt`](docs/ai.txt) | Everything in one text file for an AI to read |
+| [`skills/emotion-quilt/`](skills/emotion-quilt/SKILL.md) | The same reference as an installable skill |
 
 ```js
 const { emotions, links } = require('./data/emotions.json');
@@ -76,7 +99,7 @@ The most useful correction comes from someone who grew up using one of the words
 
 Your own knowledge of a word is welcome without a source. We'll label it as a speaker's account.
 
-To change the map, edit the files in `map/`, then run `node map/build.js`.
+To change the map, edit the files in `map/`, then run `node map/build.js`. After changing the data, also run `node ai/build.js` and `node ai/check.js`.
 
 ## Credit and licence
 

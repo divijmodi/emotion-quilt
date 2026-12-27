@@ -5239,7 +5239,7 @@
    "to": "anger",
    "relation": "can_turn_into",
    "blend": "",
-   "how": "added arousal amplifies existing anger",
+   "how": "added arousal can intensify anger that is already there; fear itself was not shown to become anger",
    "evidence": "weak",
    "evidence_note": "[felt experience or behaviour] experiment; only people already angered; abstract",
    "source": "https://doi.org/10.3389/fpsyg.2015.00725"

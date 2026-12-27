@@ -1,0 +1,15 @@
+{
+  "name": "emotion-quilt",
+  "description": "A sourced reference on human emotion, for AI assistants.",
+  "owner": {
+    "name": "Divij P. Modi",
+    "url": "https://github.com/divijmodi"
+  },
+  "plugins": [
+    {
+      "name": "emotion-quilt",
+      "source": "./",
+      "description": "A sourced reference on human emotion: 218 feelings, 200 links and 39 checked claims."
+    }
+  ]
+}
