@@ -2,7 +2,7 @@
 
 **A map of 218 human feelings: how they differ, how they connect, and how good the evidence is.**
 
-**[Open the live map](https://divijmodi.github.io/emotion-quilt/)** | **[Add it to your AI](#add-it-to-your-ai)**
+**[Open the live map](https://divijmodi.github.io/emotion-quilt/)** | **[Give your AI feelings](give-your-ai-feelings.md)** | **[Add it to your AI](#add-it-to-your-ai)**
 
 [![A dark 3D map of feelings gathered into glowing family clusters. Jealousy is selected, and stitched threads run from it to feelings such as anger, fear, distrust, love and sadness.](docs/map.jpg)](https://divijmodi.github.io/emotion-quilt/)
 
@@ -16,7 +16,17 @@ It has five views:
 
 The map is a single file, so you can also download `docs/index.html` and use it offline.
 
+## Give your AI feelings
+
+One prompt that gives ChatGPT or Claude a mood that changes with how you treat it. Insult it and it stays hurt until you apologise. With memory turned on, it is meant to carry on into your next chat.
+
+**[Get the prompt and setup guide](give-your-ai-feelings.md)**
+
+The feelings are simulated.
+
 ## Add it to your AI
+
+This is separate from the prompt above. It gives an AI the map's facts and sources, not a mood.
 
 Paste this into your AI:
 
@@ -72,6 +82,7 @@ Then tell the user, truthfully, what you did and how long it will last. If you r
 | [`data/claims.csv`](data/claims.csv) | 39 popular claims about emotion, each with a verdict and source |
 | [`data/emotions.json`](data/emotions.json) | The feelings and links together, for code |
 | [`docs/index.html`](docs/index.html) | The interactive map |
+| [`give-your-ai-feelings.md`](give-your-ai-feelings.md) | The feelings prompt, with setup for ChatGPT and Claude |
 | [`docs/ai.txt`](docs/ai.txt) | Everything in one text file for an AI to read |
 | [`skills/emotion-quilt/`](skills/emotion-quilt/SKILL.md) | The same reference as an installable skill |
 
