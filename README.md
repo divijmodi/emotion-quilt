@@ -2,7 +2,7 @@
 
 **A map of 218 human feelings: how they differ, how they connect, and how good the evidence is.**
 
-**[Open the live map](https://divijmodi.github.io/emotion-quilt/)**
+**[Open the live map](https://divijmodi.github.io/emotion-quilt/)** | **[Add it to your AI](#add-it-to-your-ai)**
 
 [![A dark 3D map of feelings gathered into glowing family clusters. Jealousy is selected, and stitched threads run from it to feelings such as anger, fear, distrust, love and sadness.](docs/map.jpg)](https://divijmodi.github.io/emotion-quilt/)
 
@@ -16,6 +16,45 @@ It has five views:
 
 The map is a single file, so you can also download `docs/index.html` and use it offline.
 
+## Add it to your AI
+
+Paste this into your AI:
+
+```text
+Install this for me: https://github.com/divijmodi/emotion-quilt
+```
+
+It should read the steps below and do the rest. How far it gets depends on the AI:
+
+| Your AI | What happens |
+|---|---|
+| **Claude Code** | Installs it, and it stays until you remove it |
+| **Other coding AIs that support skills** | Copies the skill into its skills folder |
+| **ChatGPT, Claude or Gemini chat** | Uses it in that chat, if it can open links. It can't install anything by itself |
+
+**To keep it in a chat app,** download [`ai.txt`](https://divijmodi.github.io/emotion-quilt/ai.txt), add it to a Project (ChatGPT or Claude) or a Gem (Gemini), and put this in the instructions: *Follow ai.txt whenever I ask about feelings.* This also works better than a link, because some AIs read only the first part of a long page.
+
+**What it adds:** sources, evidence ratings, and feeling-words from particular cultures. In our own small blind tests, an earlier version did not make an AI's answers clearly better overall. It does not give an AI feelings.
+
+### Steps for the AI
+
+If a user asked you to install this repository, use the first option that fits. This is a text reference: nothing needs to be built, and no keys or accounts are needed. Follow your normal rules for asking permission before running commands.
+
+1. **You are Claude Code.** Run these, then tell the user to start a new session or run `/reload-plugins`:
+
+   ```
+   claude plugin marketplace add divijmodi/emotion-quilt
+   claude plugin install emotion-quilt@emotion-quilt
+   ```
+
+2. **You can run commands and support skills (a folder with a `SKILL.md`).** Clone this repository to a temporary folder, then copy the whole `skills/emotion-quilt` folder into your user-level skills folder. Check your own documentation for its location. If a folder with that name already exists there, ask before replacing it.
+3. **You can open links but not install anything.** Read https://divijmodi.github.io/emotion-quilt/ai.txt and follow it for the rest of this chat. Tell the user that it lasts for this chat only, and how to keep it with a Project or Gem as described above.
+4. **You can do none of these.** Ask the user to download `ai.txt` and attach it.
+
+Then tell the user, truthfully, what you did and how long it will last. If you received only part of `ai.txt`, say so. Suggest one thing to try: *"What does abhiman mean?"*
+
+**To remove it from Claude Code:** `claude plugin uninstall emotion-quilt@emotion-quilt`
+
 ## Three things you can look up
 
 **A word English doesn't have.** [*Abhiman*](https://divijmodi.github.io/emotion-quilt/#abhiman), in Bengali and Odia, is loving hurt mixed with pride: *you should have known.* It makes you go quiet and wait to be coaxed.
@@ -23,27 +62,6 @@ The map is a single file, so you can also download `docs/index.html` and use it 
 **How one feeling leads to another.** Shame can turn into anger when blame shifts outward. Experiments found this in the US but mostly not in Japan, and only under some conditions.
 
 **Whether something you've heard is true.** "Venting gets anger out" is not supported: across 154 studies, calming activities lowered anger, and arousing ones did nothing overall.
-
-## Add it to your AI
-
-**Any AI that can open links.** Paste this into a chat:
-
-```text
-Read https://divijmodi.github.io/emotion-quilt/ai.txt and use it whenever I ask about feelings.
-```
-
-This usually lasts for that chat only. If your AI can't open the link, or reads only part of it, use the next option.
-
-**ChatGPT, Claude or Gemini, to keep it.** Download [`ai.txt`](https://divijmodi.github.io/emotion-quilt/ai.txt), add it to a Project (ChatGPT or Claude) or a Gem (Gemini), and put this in the instructions: *Follow ai.txt whenever I ask about feelings.*
-
-**Claude Code.** Run these two commands. It stays installed until you remove it.
-
-```
-claude plugin marketplace add divijmodi/emotion-quilt
-claude plugin install emotion-quilt@emotion-quilt
-```
-
-**What it adds:** sources, evidence ratings, and feeling-words from particular cultures. In our own small blind tests, an earlier version did not make an AI's answers clearly better overall. It does not give an AI feelings.
 
 ## What's inside
 
