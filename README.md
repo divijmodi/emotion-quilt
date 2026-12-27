@@ -6,7 +6,15 @@
 
 [![A dark 3D map of feelings gathered into glowing family clusters. Jealousy is selected, and stitched threads run from it to feelings such as anger, fear, distrust, love and sadness.](docs/map.jpg)](https://divijmodi.github.io/emotion-quilt/)
 
-Turn the 3D map to see feelings grouped into 18 families, or switch to the 2D quilt, which sorts them from unpleasant to pleasant and from stirred up to calm. The map is a single file, so you can also download `docs/index.html` and use it offline.
+It has five views:
+
+- **3D map:** feelings gathered into 18 families you can turn and fly through
+- **2D quilt:** sorted from unpleasant to pleasant, and from stirred up to calm
+- **Families:** every feeling on 18 cards
+- **Table:** all the data, to sort, filter and download
+- **Popular claims:** 39 things people say about emotions, checked against research
+
+The map is a single file, so you can also download `docs/index.html` and use it offline.
 
 ## Three things you can look up
 
