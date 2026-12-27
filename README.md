@@ -4,9 +4,9 @@
 
 **[Open the live map](https://divijmodi.github.io/emotion-quilt/)**
 
-[![A quilt of nine coloured patches filled with the names of feelings. Grief is selected, and stitched threads run from it to anger, guilt, longing, love and amusement.](docs/map.jpg)](https://divijmodi.github.io/emotion-quilt/)
+[![A dark 3D map of feelings gathered into glowing family clusters. Jealousy is selected, and stitched threads run from it to feelings such as anger, fear, distrust, love and sadness.](docs/map.jpg)](https://divijmodi.github.io/emotion-quilt/)
 
-The map is a single file, so you can also download `docs/index.html` and use it offline.
+Turn the 3D map to see feelings grouped into 18 families, or switch to the 2D quilt, which sorts them from unpleasant to pleasant and from stirred up to calm. The map is a single file, so you can also download `docs/index.html` and use it offline.
 
 ## Three things you can look up
 
@@ -56,7 +56,7 @@ An AI (Claude) did the research, writing and coding, directed by a person. **No 
 
 **The 54 culture-specific words need the most care.** No native speaker has reviewed them, and some rest on a single older account.
 
-**Position on the map is a judgement.** An AI sorted each feeling from its definition as pleasant, mixed or unpleasant, and as calm, medium or stirred up. These are not measurements, and 76 were close calls.
+**Colour and position are judgements.** In 3D, feelings are grouped by family, and the distance between them does not measure anything. An AI sorted each feeling from its definition as pleasant, mixed or unpleasant, and as calm, medium or stirred up. These are not measurements, and 76 were close calls.
 
 **There is no complete list of emotions.** Researchers disagree about how many exist and what counts as one. Here 99 entries are marked contested and 44 borderline.
 

@@ -8,7 +8,7 @@ const RKEY=['Often felt together','Can blend','Can lead to','Contrasts with','A 
 const EV={strong:'Strong evidence',moderate:'Moderate evidence',weak:'Weak evidence',theoretical:'Theory only','folk claim':'Popular belief, not tested'};
 const EC=e=>e==='strong'||e==='moderate'||e==='weak'?'s-'+e:'s-dots',ORDER=['strong','moderate','weak','theoretical','folk claim'];
 const say=l=>{const f=l.from===sel,face=/ face$/.test(l.blend);switch(l.relation){case 'commonly_co-occurs':return 'Often felt around the same time';case 'blends_with':return face?'Combine in posed faces':'Can blend'+(l.blend?' into '+l.blend:'');case 'can_turn_into':return f?'Can come next':'Can come before';case 'contrasts_with':return 'Contrasts with it';default:return f?'Can be a feeling about this one':'Can be what this feeling is about'}};
-let sel=null,all=false,firm=false,kin=false;
+let view=3,all3=true,sel=null,all=false,firm=false,kin=false;
 const ok=l=>!firm||l.evidence==='strong'||l.evidence==='moderate';
 
 // ---- patches
@@ -31,7 +31,7 @@ Q.addEventListener('keydown',ev=>{const b=ev.target.closest('.w');if(!b)return;c
 const focusable=b=>{for(const o of list)o.tabIndex=-1;b.tabIndex=0};
 
 // ---- threads
-function draw(){const g=$('threads'),o=Q.getBoundingClientRect();g.replaceChildren();const R=n=>{const r=btn.get(n).getBoundingClientRect();return {x:r.left-o.left+r.width/2,y:r.top-o.top+r.height/2,w:r.width/2+2,h:r.height/2+1}};
+function draw(){if(view===3)return;const g=$('threads'),o=Q.getBoundingClientRect();g.replaceChildren();const R=n=>{const r=btn.get(n).getBoundingClientRect();return {x:r.left-o.left+r.width/2,y:r.top-o.top+r.height/2,w:r.width/2+2,h:r.height/2+1}};
  const edge=(c,x,y)=>{const dx=x-c.x,dy=y-c.y,t=Math.min(1,dx?c.w/Math.abs(dx):9,dy?c.h/Math.abs(dy):9);return [c.x+dx*t,c.y+dy*t]};
  const bg=sv('g',{class:'bg'}),fg=sv('g',{class:'fg'}),n=new Map();
  for(const l of [...L].sort((a,b)=>ORDER.indexOf(b.evidence)-ORDER.indexOf(a.evidence))){if(!ok(l))continue;const mine=l.from===sel||l.to===sel;if(!mine&&!all)continue;
@@ -65,14 +65,14 @@ function render(){const e=by.get(sel),P=$('panel'),ls=L.filter(l=>l.from===sel||
  P.scrollTop=0}
 function paint(){const lk=new Set(L.filter(l=>ok(l)&&(l.from===sel||l.to===sel)).flatMap(l=>[l.from,l.to])),f=sel&&by.get(sel).family;Q.classList.toggle('has',!!sel);Q.classList.toggle('all',all);Q.classList.toggle('kin',kin&&!!sel);
  for(const [n,b] of btn){b.classList.toggle('me',n===sel);b.classList.toggle('on',n!==sel&&lk.has(n));b.classList.toggle('fam',by.get(n).family===f);n===sel?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current')}
- draw()}
+ draw();S3.ask()}
 const small=()=>matchMedia('(max-width:820px)').matches;
 function open(n,focus,quiet){sel=n;$('panel').hidden=false;document.body.classList.toggle('open',true);render();paint();focusable(btn.get(n));if(!quiet)history.replaceState(null,'','#'+encodeURIComponent(n));
- if(focus)$('ph').focus({preventScroll:true});if(quiet)return;const r=btn.get(n).getBoundingClientRect(),bot=small()?innerHeight*.44:innerHeight-20;if(r.top<20||r.bottom>bot)scrollTo({top:scrollY+r.top-bot*.4})}
-function close(back){const b=btn.get(sel);sel=null;kin=false;$('panel').hidden=true;document.body.classList.remove('open');paint();history.replaceState(null,'','#');if(back&&b)b.focus({preventScroll:true})}
+ if(focus)$('ph').focus({preventScroll:true});if(view===3){S3.go(n);if(!quiet&&small()){const y=$('stage').getBoundingClientRect().top;if(y<0||y>60)scrollTo({top:scrollY+y-4})}return}if(quiet)return;const r=btn.get(n).getBoundingClientRect(),bot=small()?innerHeight*.44:innerHeight-20;if(r.top<20||r.bottom>bot)scrollTo({top:scrollY+r.top-bot*.4})}
+function close(back){const b=btn.get(sel);sel=null;kin=false;$('panel').hidden=true;document.body.classList.remove('open');paint();history.replaceState(null,'','#');if(back&&b)(view===3?$('space'):b).focus({preventScroll:true})}
 addEventListener('keydown',ev=>{if(ev.key==='Escape'&&sel&&!(document.activeElement===$('q')&&!$('hits').hidden))close(true)});
 addEventListener('hashchange',()=>{const n=hash();if(n&&n!==sel)open(n)});const hash=()=>{try{const n=decodeURIComponent(location.hash.slice(1));return by.has(n)?n:null}catch{return null}};
-const tog=(id,f)=>$(id).addEventListener('click',()=>{const v=f();$(id).setAttribute('aria-pressed',v);if(sel&&id==='firm')render();paint()});tog('all',()=>all=!all);tog('firm',()=>firm=!firm);
+const tog=(id,f)=>$(id).addEventListener('click',()=>{const v=f();$(id).setAttribute('aria-pressed',v);if(sel&&id==='firm')render();paint()});tog('all',()=>view===3?all3=!all3:all=!all);tog('firm',()=>firm=!firm);
 
 // ---- search
 const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();let hi=0,H=[];
@@ -82,12 +82,14 @@ const pick=e=>{$('q').value='';H=[];hits(false);open(e.name,true)};
 $('q').addEventListener('input',find);$('q').addEventListener('blur',()=>hits(false));$('q').addEventListener('keydown',ev=>{if(ev.key==='Enter'&&H[hi])pick(H[hi]);else if(ev.key==='Escape')hits(false);else if(H.length&&(ev.key==='ArrowDown'||ev.key==='ArrowUp')){ev.preventDefault();hi=(hi+(ev.key==='ArrowDown'?1:H.length-1))%H.length;hits(true)}});
 
 // ---- words around the quilt
-$('lede').textContent=`${E.length} human feelings, sewn where they sit between pleasant and unpleasant, calm and stirred up. Choose one to see the threads that tie it to others.`;
+function setView(v){view=v;$('stage').hidden=v!==3;Q.hidden=v===3;$('v3').setAttribute('aria-pressed',v===3);$('v2').setAttribute('aria-pressed',v===2);$('all').setAttribute('aria-pressed',v===3?all3:all);$('lede').textContent=E.length+(v===3?' human feelings, gathered into 18 families. Turn the map, then choose a feeling to see the threads that tie it to others.':' human feelings, sewn where they sit between pleasant and unpleasant, calm and stirred up. Choose one to see the threads that tie it to others.');S3.show(v===3);paint();if(sel)open(sel,false,true)}
+$('v3').onclick=()=>setView(3);$('v2').onclick=()=>setView(2);
 const line=(c,r)=>sv('svg',{width:74,height:20,viewBox:'0 0 74 20',class:'r'+r,'aria-hidden':'true'},sv('path',{class:'th '+c,d:'M8 10H66'})),knot=e=>{const s=mark(e);s.setAttribute('width',20);s.setAttribute('height',20);for(const p of s.children){p.setAttribute('stroke','#fff');p.setAttribute('stroke-width',1.6);p.setAttribute('fill',p.getAttribute('class')==='f'?'#fff':'none')}return s};
 const no=new Set(L.flatMap(l=>[l.from,l.to]));
 $('key').append(el('div',{},el('h2',{},'Thread colours'),el('ul',{},RKEY.map((t,i)=>el('li',{},line('s-moderate',i),t)))),
- el('div',{},el('h2',{},'Stitches'),el('ul',{},[['s-strong','Strong evidence'],['s-moderate','Moderate evidence'],['s-weak','Weak evidence'],['s-dots','Theory or popular belief']].map(([c,t])=>el('li',{},line(c,3),t))),el('ul',{},[[{},'A feeling'],[{band_confidence:'unsure'},'A feeling whose patch was a close call'],[{type:'culture-specific'},'A word from a particular culture or language']].map(([e,t])=>el('li',{},knot(e),t)))),
- el('div',{},el('h2',{},'Read with care'),el('p',{},'The patch for each feeling is a judgement made by an AI from its definition, not a measurement.'),el('p',{},'A thread is a tendency found in studies or proposed in theory. It does not prove that one feeling causes another.'),el('p',{},`${E.filter(e=>!no.has(e.name)).length} feelings have no thread because no sourced link was found. No expert has reviewed this map, and it is not medical advice.`)));
+ el('div',{},el('h2',{},'Stitches'),el('ul',{},[['s-strong','Strong evidence'],['s-moderate','Moderate evidence'],['s-weak','Weak evidence'],['s-dots','Theory or popular belief']].map(([c,t])=>el('li',{},line(c,3),t))),el('ul',{},[[{},'A feeling'],[{band_confidence:'unsure'},'A feeling whose colour and patch were a close call'],[{type:'culture-specific'},'A word from a particular culture or language']].map(([e,t])=>el('li',{},knot(e),t)))),
+ el('div',{},el('h2',{},'Read with care'),el('p',{},'In 3D, feelings are grouped by family. The distance between them does not measure anything.'),el('p',{},'Colour, and the patch in the 2D quilt, show how pleasant and how stirred up a feeling is. An AI judged this from each definition. It is not a measurement.'),el('p',{},'A thread is a tendency found in studies or proposed in theory. It does not prove that one feeling causes another.'),el('p',{},`${E.filter(e=>!no.has(e.name)).length} feelings have no thread because no sourced link was found. No expert has reviewed this map, and it is not medical advice.`)));
 const deg=n=>L.filter(l=>l.from===n||l.to===n).length;
 $('idle').append(el('h2',{},'Most threads'),el('div',{class:'near'},E.map(e=>[e.name,deg(e.name)]).sort((x,y)=>y[1]-x[1]).slice(0,8).map(([n,c])=>go(n,n+', '+c))),el('p',{class:'small'},'Some feelings have been studied far more than others, so more threads does not mean a more important feeling.'));
-const first=hash();if(first)open(first,false,true);else if(!small()&&by.has('grief'))open('grief',false,true);else paint();
+/*SPACE*/
+setView(3);const first=hash();if(first)open(first,false,true);
