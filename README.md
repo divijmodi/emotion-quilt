@@ -2,13 +2,15 @@
 
 **A map of 218 human feelings: how they differ, how they connect, and how good the evidence is.**
 
-![A quilt of nine coloured patches filled with the names of feelings. Grief is selected, and stitched threads run from it to anger, guilt, longing, love and amusement.](docs/map.jpg)
+**[Open the live map](https://divijmodi.github.io/emotion-quilt/)**
 
-Download this repository and open `docs/index.html` in a browser. The map is a single file that works offline.
+[![A quilt of nine coloured patches filled with the names of feelings. Grief is selected, and stitched threads run from it to anger, guilt, longing, love and amusement.](docs/map.jpg)](https://divijmodi.github.io/emotion-quilt/)
+
+The map is a single file, so you can also download `docs/index.html` and use it offline.
 
 ## Three things you can look up
 
-**A word English doesn't have.** *Abhiman*, in Bengali and Odia, is loving hurt mixed with pride: *you should have known.* It makes you go quiet and wait to be coaxed.
+**A word English doesn't have.** [*Abhiman*](https://divijmodi.github.io/emotion-quilt/#abhiman), in Bengali and Odia, is loving hurt mixed with pride: *you should have known.* It makes you go quiet and wait to be coaxed.
 
 **How one feeling leads to another.** Shame can turn into anger when blame shifts outward. Experiments found this in the US but mostly not in Japan, and only under some conditions.
 
