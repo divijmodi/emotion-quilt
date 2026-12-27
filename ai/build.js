@@ -12,8 +12,8 @@ const REPO='https://github.com/divijmodi/emotion-quilt',dot=s=>/[.?!]$/.test(s)?
 const common=e=>/^Cross-cultural or English/i.test(e.culture_or_language||'Cross-cultural or English');
 const feelings=(src,list=E)=>{const by={};list.forEach(e=>(by[e.family]=by[e.family]||[]).push(e));
   return Object.keys(by).sort().map(f=>`### ${f}\n\n`+by[f].map(e=>{
-    const tag=[e.pleasantness,e.energy,common(e)?'':e.culture_or_language+'; not reviewed by a native speaker'].filter(Boolean).join(', ');
-    let s=`- **${e.name}** (${tag}): ${dot(e.meaning)}`;
+    const tag=[e.pleasantness,e.energy].filter(Boolean).join(', ');
+    let s=`- **${e.name}** (${tag}): ${common(e)?'':`Language or culture: ${dot(e.culture_or_language)} Not reviewed by a native speaker. Meaning: `}${dot(e.meaning)}`;
     if(e.typical_trigger)s+=` Often follows: ${dot(e.typical_trigger)}`;
     if(e.typical_urge)s+=` Urge: ${dot(e.typical_urge)}`;
     if(e.similar_to)s+=` Compare with: ${e.similar_to.replace(/; /g,', ')}.`;

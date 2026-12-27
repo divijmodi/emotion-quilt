@@ -1,6 +1,6 @@
 {
   "name": "emotion-quilt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A sourced reference on human emotion: 218 feelings, 200 links and 39 checked claims.",
   "author": { "name": "Divij P. Modi", "url": "https://github.com/divijmodi" },
   "homepage": "https://divijmodi.github.io/emotion-quilt/",
